@@ -1,0 +1,64 @@
+{
+  "triage_scenarios": [
+    {
+      "id": "Triage-001",
+      "patientId": "PT-A342",
+      "condition": {
+        "resourceType": "Condition",
+        "code": {
+          "text": "Myocardial infarction"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        }
+      },
+      "observations": [
+        {
+          "resourceType": "Observation",
+          "code": {
+            "text": "Blood Pressure"
+          },
+          "valueQuantity": {
+            "value": 180,
+            "unit": "mmHg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "Triage-002",
+      "patientId": "PT-B991",
+      "condition": {
+        "resourceType": "Condition",
+        "code": {
+          "text": "Ischemic stroke"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        }
+      },
+      "observations": [
+        {
+          "resourceType": "Observation",
+          "code": {
+            "text": "Glasgow Coma Scale"
+          },
+          "valueQuantity": {
+            "value": 9,
+            "unit": "{score}"
+          }
+        }
+      ]
+    }
+  ]
+}

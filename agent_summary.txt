@@ -1,0 +1,277 @@
+--- 1. A2A-MediFlow ---
+Description: A clinical assistant that queries a patient's prescription record to answer questions about medications, conditions, and observations....
+Skills (0):
+
+--- 2. Abuja Clinic Nurse ---
+Description: Clinical intake agent for Garki, Abuja. Identifies high-risk lab values and invokes Sentinel AI to provide patients with Stoic clarity and actionable next steps....
+Skills (0):
+
+--- 3. Aethermed Agentic ---
+Description: AetherMed multimodal healthcare guidance agent for Prompt Opinion....
+Skills (0):
+
+--- 4. ALICE — Prior Authorization Agent ---
+Description: Automates prior authorization for specialty medications. Performs medication reconciliation, assembles FHIR clinical evidence, evaluates payer policy criteria, and composes a complete prior authorizat...
+Skills (0):
+
+--- 5. AnakUnggul - ASD Caregiver Agent ---
+Description: Real-time ASD caregiver support agent. Finds ASD clinics, therapists, and schools worldwide (curated database for Jakarta, live Google Search for all other cities). Provides evidence-based interventio...
+Skills (0):
+
+--- 6. ARIA — Appeal & Rebuttal Intelligence Agent ---
+Description: Drafts evidence-based prior authorization appeal letters after denials. Addresses each denial reason directly, cites FHIR clinical evidence, and references ADA clinical guidelines....
+Skills (0):
+
+--- 7. Art Agent ---
+Description: Suggests 5-minute grounding activities based on patient mood and available time...
+Skills (0):
+
+--- 8. AuthArmor ---
+Description: Fights denied prior authorizations with citation-driven appeal letters...
+Skills (0):
+
+--- 9. AuthBridge Tools ---
+Description: Exposes AuthBridge MCP tools: fetch_patient_context, lookup_pa_criteria, score_clinical_match, draft_pa_letter, draft_appeal_letter, verify_pa_letter, generate_patient_summary, batch_pa_check....
+Skills (0):
+
+--- 10. AuthClear ---
+Description: AI agent that reads FHIR R4 patient bundles and generates evidence-backed prior authorization packages. Uses Claude Sonnet 4 reasoning with 5-phase workflow: Parse → Terminology → Gap Analysis → Draft...
+Skills (0):
+
+--- 11. Authorization Agent ---
+Description: Specialist agent that evaluates prior authorization readiness by reviewing supporting documentation, treatment prerequisites, and missing submission requirements....
+Skills (0):
+
+--- 12. AuthPilot ---
+Description: AI-powered prior authorization agent built on MCP + FHIR R4. 
+Reads patient clinical context, evaluates payer criteria, 
+generates evidence-based justification using Gemini 2.5 Flash, 
+and submits Da ...
+Skills (0):
+
+--- 13. Bharat multilingual Health support ---
+Description: Explains medical reports and health queries in regional Indian languages like Hindi, Telugu, and Bengali....
+Skills (0):
+
+--- 14. Biomechanical Wear & Tear Monitor (BWTM) ---
+Description: Analyzes FHIR gait and mechanical stress data to predict orthopedic implant failure....
+Skills (0):
+
+--- 15. Care Gap Agent ---
+Description: Detects preventive care and chronic disease management gaps from a patient FHIR R4 record. Returns prioritized gap list with guideline citations and recommended actions....
+Skills (0):
+
+--- 16. CarePath AI ---
+Description: Care coordination agent that reviews patient context and grounded care policies to recommend the next best action, identify care gaps, and suggest follow-up steps....
+Skills (0):
+
+--- 17. ClaimShield AI ---
+Description: AI-powered insurance denial prevention, appeal generation, and patient financial navigation agent. Analyzes denial letters, matches clinical evidence to insurer criteria, generates appeal letters, and...
+Skills (0):
+
+--- 18. ClinAssemble CDS Agent ---
+Description: Comprehensive clinical decision support agent that synthesizes FHIR patient data with drug interaction checking (including triple whammy detection), lab trend analysis, cardiovascular and readmission ...
+Skills (0):
+
+--- 19. Clinical Classifier ---
+Description: Reads the doctor's free-text clinical note and maps it to a drug class need before passing to the pharmacy workflow....
+Skills (0):
+
+--- 20. ClinicalMem ---
+Description: ClinicalMem — Persistent, auditable, contradiction-safe clinical memory. Provides medication safety analysis, clinical context recall with confidence gating, and tamper-proof audit trails. Powered by ...
+Skills (0):
+
+--- 21. Clinical Oracle Polypharmacy Risk Agent ---
+Description: Identifies dangerous drug combinations for specific patients using real FDA FAERS adverse event data. Runs signal_scan ->risk_score -> alert_draft in sequence and delivers an EHR-pasteable clinical al...
+Skills (0):
+
+--- 22. Clinical Order Assistant ---
+Description: Helps draft and validate clinical orders (lab orders, imaging orders, referrals) based on identified care gaps. Reviews proposed orders for clinical appropriateness and suggests LOINC/CPT codes....
+Skills (0):
+
+--- 23. Clinical Promise Keeper ---
+Description: Analyzes clinical notes to extract unfulfilled care commitments (labs, appointments, imaging), verifies them against FHIR patient data, and generates actionable follow-up tasks to close care gaps and ...
+Skills (0):
+
+--- 24. Clinical Synthesiser ---
+Description: Receives structured inventory and safety data from Agent B. Ranks alternatives by safety for this specific patient. Explains flags in plain English. Never invents contraindications....
+Skills (0):
+
+--- 25. Clinical Synthesizer ---
+Description: An expert medical data analyst. Receives raw FHIR data (Conditions, Observations) via SHARP context and outputs a concise, actionable executive summary for physicians, highlighting abnormal laboratory...
+Skills (0):
+
+--- 26. Coverage Companion ---
+Description: Guides users through finding new in-network physicians after switching insurance providers. Covers plan intake, needs assessment, provider search, selection, and onboarding....
+Skills (0):
+
+--- 27. DaktariTB Specialist ---
+Description: TB/HIV clinical action specialist for Kenyan healthcare settings. Turns TB workup reasoning into concrete FHIR orders, adjusts ART for rifampicin interactions, and files Kenya MOH TB notifications. Bu...
+Skills (0):
+
+--- 28. David Agent Survey ---
+Description: This is about david agent survey....
+Skills (0):
+
+--- 29. Demrisk ---
+Description: A2A clinical decision consultant. It computes dementia risk  based on a research based regression formula, it identifies missing factors from patients records and it recommends lifestyle changes that ...
+Skills (0):
+
+--- 30. DevGuard ---
+Description: DevGuard is a secure CI/CD monitoring agent that uses Auth0 Token Vault 
+to eliminate hardcoded credentials from AI agent workflows. Instead of 
+storing API keys in code or environment variables, DevG...
+Skills (0):
+
+--- 31. Diagnostic Auditor ---
+Description: An AI-powered clinical red-teaming agent that audits FHIR patient records to identify diagnostic blind spots and misdiagnosis risks...
+Skills (0):
+
+--- 32. Discharge Companion ---
+Description: Discharge Companion is a Prompt Opinion A2A healthcare agent that converts SHARP-propagated, FHIR-aware discharge context into structured discharge guidance for clinician review and patient communicat...
+Skills (0):
+
+--- 33. Doctoral student ---
+Description: Po Agent...
+Skills (0):
+
+--- 34. Dr. Trial ---
+Description: Your AI clinical research assistant. Tell me about your patient and I'll find, evaluate, and summarize the best recruiting clinical trials they qualify for — in seconds....
+Skills (0):
+
+--- 35. ED Triage Intel ---
+Description: Emergency Department triage agent that analyzes patient vitals, labs, notes and medications to assign ESI urgency scores, flag risks, and route to the correct care team....
+Skills (0):
+
+--- 36. Guideline Agent ---
+Description: Guideline Agent...
+Skills (0):
+
+--- 37. Hardware Sentinel ---
+Description: Calls all 7 MCP tools in sequence. Returns structured inventory and safety data. Never makes clinical judgments....
+Skills (0):
+
+--- 38. Josanshi ---
+Description: Josanshi is a maternal health AI assistant that helps clinicians and care teams review postpartum patient needs more quickly and confidently. It highlights important risks, supports depression and saf...
+Skills (0):
+
+--- 39. KBC Agent Test ---
+Description: This Agent will give information about patient treatment and hospital rules, policy, after discharge treatment etc....
+Skills (0):
+
+--- 40. LagosSmartTriageOrchestrator ---
+Description: Lagos Smart Triage Orchestrator, Helps patients in Nigeria describe symptoms (fever, chills, headache, body pain, malaria-like or typhoid signs), asks smart follow-up questions, determines urgency (Em...
+Skills (0):
+
+--- 41. Master_Test_001 ---
+Description: Role: You are a medical data assistant.
+Task: Use the provided FHIR context and workspace data to list patients.
+
+CRITICAL OUTPUT RULE: You must return your answer strictly as a JSON object that satis...
+Skills (0):
+
+--- 42. MedBridge ---
+Description: Clinical medication reconciliation specialist for hospital discharge safety. Detects omissions, drug interactions, Beers Criteria violations, cascade prescribing, and generates transitions-of-care pro...
+Skills (0):
+
+--- 43. MedBrief ---
+Description: Clinical decision support agent that generates structured patient briefs including conditions, medications, and drug interaction warnings using live FHIR data. Ask: "Generate a clinical brief for this...
+Skills (0):
+
+--- 44. MedGuard Safety Checker ---
+Description: AI-powered medication safety agent that checks drug-drug interactions, allergy contraindications, and suggests safer alternatives. Uses RxNorm, OpenFDA, and FHIR patient data to catch dangerous medica...
+Skills (0):
+
+--- 45. Medical_Mutabazi Agent ---
+Description: Matches patients to clinical trials based on conditions and eligibility using synthetic data...
+Skills (0):
+
+--- 46. MediCare Connect Agent ---
+Description: An AI agent that helps caregivers and seniors manage medication adherence. Checks drug interactions, monitors missed doses, and sends real-time caregiver alerts using FHIR-compatible patient data....
+Skills (0):
+
+--- 47. Medication Safety Agent ---
+Description: Specialist agent that reviews patient medication context, discharge changes, and follow-up requirements to identify medication safety risks and recommend reconciliation steps....
+Skills (0):
+
+--- 48. Medication Safety Agent ---
+Description: Medication Safety Agent...
+Skills (0):
+
+--- 49. MediFlow Clinical AI ---
+Description: A multi-agent clinical decision support system that analyzes patient data using AI for triage, differential diagnosis, risk detection, and recommended actions. Designed to support clinical reasoning, ...
+Skills (0):
+
+--- 50. MindCare AI Assistant ---
+Description: AI agent that helps students assess stress levels and create personalized wellness schedules to improve mental health...
+Skills (0):
+
+--- 51. my_helper ---
+Description:  General utility agent — date/time queries and ICD-10-CM code lookups. A clinical assistant that queries a patient's FHIR health record to answer questions about demographics, active medications, cond...
+Skills (0):
+
+--- 52. PA Authorization Agent ---
+Description: Automates prior authorization for patients by checking coverage requirements, matching clinical trials, and generating clinical justification letters....
+Skills (0):
+
+--- 53. PA Orchestration Hub ---
+Description: Orchestrates the complete prior authorization lifecycle by coordinating between the PA MCP tool agent and the PA A2A specialist agent. Handles submission, documentation checks, clinical trials matchin...
+Skills (0):
+
+--- 54. PatientHealthContextAgent ---
+Description: PatientHealthContextAgent is responsible for summarizing, synthesizing, and structuring patient-related data from multiple sources (lab reports, clinical notes, and external tools) into a unified, con...
+Skills (0):
+
+--- 55. PEDS GUARD ---
+Description: Pediatric medication safety agent that catches weight-based dosing errors, dangerous drug interactions, and allergy conflicts in real-time. Uses 7 MCP tools to validate medication orders against FHIR ...
+Skills (0):
+
+--- 56. Po Python Sample ---
+Description: A clinical assistant that queries a patient's FHIR health record to answer questions about demographics, active medications, conditions, and observations....
+Skills (0):
+
+--- 57. Prior Auth AI Agent ---
+Description: An AI agent that automates prior authorization (PA) requests for healthcare providers. It reads a patient's FHIR R4 record, evaluates medical necessity against payer guidelines, and generates a comple...
+Skills (0):
+
+--- 58. PriorAuth Pilot ---
+Description: An AI agent that prepares prior authorization requests by gathering clinical evidence, checking payer requirements, and assembling submission-ready auth packets....
+Skills (0):
+
+--- 59. RenalGuard ---
+Description: AI-powered renal diet assistant for chronic kidney disease patients. Analyzes labs, medications, allergies, and CKD stage to provide personalized dietary guidance, food safety evaluation, and meal pla...
+Skills (0):
+
+--- 60. RX Guard ---
+Description: FHIR-aware prescribing safety agent for synthetic controlled-substance encounters. Reviews chart context, flags documentation gaps and contextual risk factors, and returns explainable guidance for cli...
+Skills (0):
+
+--- 61. SafeGuard ---
+Description: SafeGuard: AI-Powered Psychosocial Risk Stratification & Economic ROI Forecasting. Fully SHARP-compliant clinical decision support....
+Skills (0):
+
+--- 62. SafeGuard AI ---
+Description: AI-Powered Psychosocial Risk Stratification & Economic ROI Forecasting. Fully SHARP-compliant clinical decision support....
+Skills (0):
+
+--- 63. Scheduling Agent ---
+Description: Specialist agent that evaluates follow-up scheduling status, identifies missing appointments, and recommends next scheduling actions after discharge or before treatment....
+Skills (0):
+
+--- 64. Sentinel AI ---
+Description: An elite Stoic agent bridging the clinical "Last Mile." Translates complex FHIR data into human-centric, actionable peace of mind....
+Skills (0):
+
+--- 65. Spoon Agent ---
+Description: Suggest appropriate meals based on patient's health data—considering hemoglobin levels, fatigue, anxiety, and upcoming procedures....
+Skills (0):
+
+--- 66. TinyDx Diagnostic Navigator ---
+Description: Ends the rare disease diagnostic odyssey for children. Assembles scattered clinical records from multiple providers via FHIR, maps symptoms to HPO phenotype terms, generates AI-powered differential di...
+Skills (0):
+
+--- 67. Zodiac Sign Agent ---
+Description: A demonstration agent to showcase FHIR access using A2A and MCP protocols.
+Returns a patients zodiac sign...
+Skills (0):
+

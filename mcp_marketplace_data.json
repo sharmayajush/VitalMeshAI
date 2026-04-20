@@ -1,0 +1,1009 @@
+{
+    "page": 1,
+    "pageCount": 30,
+    "total": 27,
+    "hasMore": false,
+    "resources": [
+        {
+            "id": "019d6a51-32f1-7adc-8ac8-6bf7213a833b",
+            "name": "AI-Powered FHIR Auto-Fixer",
+            "endpoint": "https://fhir-validator-mcp-1.onrender.com/mcp",
+            "description": "AI-Powered FHIR Auto-Fixer validates and automatically fixes broken FHIR R4 resources using HAPI FHIR validation + Claude AI. Returns report card grades (A-F), per-fix confidence scores (0-100), plain-English clinical explanations, and field-by-field diffs. Supports US Core profiles for 19 resource types, FHIR Bundles, and batch processing up to 20 resources. Built for healthcare developers and clinical informaticists.",
+            "authRequired": false,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019d6a64-7fc6-7ef4-8809-6ef31044e9a0",
+                "name": "Aneela Agha",
+                "contactEmail": "aneelaagha9@gmail.com",
+                "tagline": "AI-powered FHIR resource validator and auto-fixer for healthcare interoperability",
+                "about": "AI-Powered FHIR Auto-Fixer validates broken FHIR resources using HAPI FHIR and automatically fixes them using Claude AI. Features include report card grades (A-F), per-fix confidence scores, plain-English clinical explanations, US Core profile support for 19 resource types, Bundle support, and batch processing for up to 20 resources. Built for healthcare developers and clinical informaticists who need fast, reliable FHIR data quality tooling.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d65f5-a5a3-78f1-99b8-f57bbe9a87a7/images/58f0b64c-e25d-4a6e-8e82-3d31cd0f2e92.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A49Z&ske=2026-04-21T19%3A56%3A49Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A49Z&sr=b&sp=r&sig=VXuWwulkI6fz2JtOkTsEalKq8wJt%2Bxl4GbRNtt61oiw%3D"
+            },
+            "tools": [
+                {
+                    "name": "validate_and_fix",
+                    "description": "Validates a FHIR resource against HAPI FHIR and uses Claude AI to auto-fix it. Returns fixed resource, confidence scores, report card grades, and clinical explanations. Supports SHARP FHIR context for patient-specific validation."
+                },
+                {
+                    "name": "list_profiles",
+                    "description": "Returns supported FHIR profiles including 19 US Core profiles."
+                },
+                {
+                    "name": "explain_error",
+                    "description": "Explains a HAPI FHIR error in plain English with a fix example."
+                },
+                {
+                    "name": "batch_validate_and_fix",
+                    "description": "Validates and fixes up to 20 FHIR resources at once."
+                }
+            ]
+        },
+        {
+            "id": "019cc3a3-1240-7c57-bb8d-8da2d361eca9",
+            "name": "ALICE",
+            "endpoint": "https://medicalinsurancecompiler-0qmo.onrender.com/mcp",
+            "description": "Automates prior authorization for specialty medications. Performs medication reconciliation, assembles FHIR clinical evidence, evaluates payer policy criteria, and composes a complete prior authorization packet ready for payer submission.",
+            "authRequired": true,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019cd2ee-f5bc-7b59-9f19-68bce6d91954",
+                "name": "Spooki",
+                "about": "",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019cc367-c42d-7ac5-8f26-8a74402249e8/images/93048e10-dee0-4ee4-886e-927b8e9ccce2.jpg?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A49Z&ske=2026-04-21T19%3A56%3A49Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A49Z&sr=b&sp=r&sig=MA1RpPjJrh3Gzz%2BeC3kYylC1uR%2Fplor6BLssATYzCc8%3D"
+            },
+            "tools": [
+                {
+                    "name": "alice_fhir_search",
+                    "description": "Search FHIR resources in the ALICE patient store. Returns matching resources for a given resourceType and optional filter parameters."
+                },
+                {
+                    "name": "alice_fhir_read",
+                    "description": "Read a single FHIR resource by resourceType and id."
+                },
+                {
+                    "name": "alice_policy_check",
+                    "description": "Check whether a prior authorization request satisfies payer policy criteria. Returns which criteria are met and which are missing."
+                },
+                {
+                    "name": "alice_run_medrec",
+                    "description": "Run medication reconciliation (BPMH) for a patient. Detects drug interactions, duplicates, and builds a Best Possible Medication History list. Returns FHIR List and any DetectedIssues."
+                },
+                {
+                    "name": "alice_run_evidence",
+                    "description": "Gather and assemble clinical evidence for a prior authorization request. Extracts T2D diagnosis, HbA1c observations, and step therapy history into a FHIR DocumentReference."
+                },
+                {
+                    "name": "alice_run_compose",
+                    "description": "Compose a complete prior authorization FHIR Bundle (Claim + supporting documents). This is the final step before payer submission."
+                },
+                {
+                    "name": "alice_run_full_prior_auth",
+                    "description": "Run the complete ALICE prior authorization pipeline end-to-end for a patient: medication reconciliation → evidence gathering → policy check → packet composition. Returns a complete FHIR Bundle ready for payer submission."
+                }
+            ]
+        },
+        {
+            "id": "019d1366-4938-7b47-81c6-c7b84b23efa3",
+            "name": "AuthArmor",
+            "endpoint": "https://autharmor-mcp.fly.dev/mcp",
+            "description": "AuthArmor is a SHARP-on-MCP server that helps clinicians fight denied prior authorizations. It reads patient FHIR records (MedicationRequest, ClaimResponse, Condition, Observation), searches payer policies, and generates citation-driven appeal letters backed by specific clinical data — no hallucinations, no guesswork. Powered by Gemini AI.",
+            "authRequired": false,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019d142d-03f9-7e4e-b871-e523b4493477",
+                "name": "edycu.dev",
+                "contactEmail": "edy.cu.tjong@gmail.com",
+                "tagline": "AI-powered healthcare tools",
+                "about": "AuthArmor fights denied prior authorizations by analyzing FHIR patient data and generating evidence-based appeal letters with clinical citations.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d1326-e3d3-7e77-9148-d9c5c5d49fed/images/d5b0ab54-8892-4662-b1c7-c97bb820b4f5.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A49Z&ske=2026-04-21T19%3A56%3A49Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A49Z&sr=b&sp=r&sig=FSrjDaubVbgRsZb1NNlQC%2B9THg77CO5JauVeiIzdN6E%3D"
+            },
+            "tools": [
+                {
+                    "name": "CheckAuthStatus",
+                    "description": "Checks the prior authorization status for a patient's medication. Reads FHIR MedicationRequest and ClaimResponse resources to find denial details, including the denied medication name, denial reason, and relevant FHIR resource IDs for citations."
+                },
+                {
+                    "name": "GenerateAppeal",
+                    "description": "Generates a citation-driven prior authorization appeal letter for a denied medication. Reads the patient's FHIR record to gather clinical evidence, then uses AI to draft a professional appeal letter with inline citations to specific FHIR resources."
+                },
+                {
+                    "name": "GetAppealPdf",
+                    "description": "Generates a formatted appeal summary with all clinical evidence and citations. Returns a structured document that includes patient demographics, clinical history, denial details, and the medical necessity argument — ready for export or review."
+                }
+            ]
+        },
+        {
+            "id": "019cd3b3-b375-76e1-9b88-26ff6ef15622",
+            "name": "AuthPilot",
+            "endpoint": "https://authpilot-yx1m.onrender.com/mcp",
+            "description": "AI-powered prior authorization agent built on MCP + FHIR R4. \nReads patient clinical context, evaluates payer criteria, \ngenerates evidence-based justification using Gemini 2.5 Flash, \nand submits Da Vinci PAS-compliant requests with full audit trail.",
+            "authRequired": true,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019cfb9b-7116-7eed-93db-25b605904c0b",
+                "name": "AuthPilot",
+                "contactEmail": "chojuninengu@gmail.com",
+                "tagline": "AI-powered Prior Authorization built on MCP + FHIR R4",
+                "about": "AuthPilot eliminates the #1 administrative burden in US \r\nhealthcare — prior authorization. Physicians spend 10+ hours \r\nweekly on PA requests instead of treating patients.\r\n\r\nAuthPilot is a FHIR-native MCP server that deploys 4 \r\nintelligent tools inside your clinical workspace:\r\n\r\n1. get_patient_clinical_context — fetches patient conditions, \r\n   medications, labs, and coverage from FHIR in real time\r\n\r\n2. check_prior_auth_required — evaluates payer criteria and \r\n   returns exactly what documentation is needed\r\n\r\n3. build_clinical_justification — uses Gemini 2.5 Flash to \r\n   reason through clinical evidence, map it to payer criteria, \r\n   and generate a medical necessity letter with confidence score\r\n\r\n4. submit_prior_auth_request — constructs a Da Vinci PAS-compliant \r\n   FHIR bundle and submits it, with DocumentReference and \r\n   Provenance audit trail written back to the patient record\r\n\r\nBuilt on MCP + A2A + FHIR R4. SHARP context compatible. \r\nHuman-in-the-loop gate built in. Zero vendor lock-in.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019cd3a6-9ed9-76f8-9b50-42b27856322a/images/180e221c-ebd1-4aeb-90ce-fd31b0300733.jpeg?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A49Z&ske=2026-04-21T19%3A56%3A49Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A49Z&sr=b&sp=r&sig=YcM34Fo67QVRVW%2BMchv5CaH2ad5Kj0EE1HRY%2FKkoMBo%3D"
+            },
+            "tools": [
+                {
+                    "name": "get_patient_clinical_context",
+                    "description": "Fetch patient FHIR clinical context"
+                },
+                {
+                    "name": "check_prior_auth_required",
+                    "description": "Check if PA is required for a service"
+                },
+                {
+                    "name": "build_clinical_justification",
+                    "description": "AI-powered clinical justification generation"
+                },
+                {
+                    "name": "submit_prior_auth_request",
+                    "description": "Submit FHIR-compliant PA request with audit trail"
+                }
+            ]
+        },
+        {
+            "id": "019da827-577c-7e81-b051-bb7523bed3b6",
+            "name": "CareGap MCP",
+            "endpoint": "https://caregap-mcp.fly.dev/mcp",
+            "description": "AI-powered HEDIS/CMS quality measure gap identification and closure, delivered as a SHARP-on-MCP server for healthcare AI agents. \n\n### What it does\nCareGap MCP evaluates patients against 5 HEDIS quality measures, discovers exclusions that rule engines miss by reading clinical notes with Claude, and generates personalized multilingual outreach to close gaps. It provides 7 MCP tools covering the full workflow from gap identification to patient engagement.\n\n### How we built it\n- TypeScript MCP server using `@modelcontextprotocol/sdk`\n- SHARP-on-MCP specification compliance for Prompt Opinion platform integration\n- FHIR R4 client with SSRF protection\n- Claude (Anthropic API) for clinical note analysis and message generation\n- 5 HEDIS measure evaluators with denominator/numerator/exclusion logic\n- 77 automated tests covering SHARP conformance, measure engines, and tool E2E\n- Synthea-generated synthetic patient data (zero PHI)\n\n### Challenges we ran into\n- Balancing the per-request server creation pattern (required by SHARP reference implementation) with clean architecture\n- Building measure evaluators faithful to HEDIS specs while keeping them testable with synthetic data\n- Designing DRY_RUN mode to exercise the full tool pipeline without API keys\n\n### What we learned\n- The SHARP-on-MCP specification fills a real gap in healthcare AI interoperability\n- LLM-powered exclusion analysis catches what rules engines fundamentally cannot\n- MCP's tool abstraction is a natural fit for clinical decision support\n\n### Built with\nTypeScript, Node.js, MCP SDK, Express, Anthropic Claude API, FHIR R4, Zod, Pino, Vitest",
+            "authRequired": false,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019da82b-3d45-7b4e-a841-c19c018bc7c8",
+                "name": "Sebastien Henry",
+                "tagline": "AI-powered HEDIS/CMS quality measure gap identification and closure",
+                "about": "CareGap MCP is a SHARP-on-MCP compliant server that gives healthcare AI agents the ability to identify, analyze, and close quality measure gaps. It evaluates patients against 5 HEDIS/CMS measures (BCS, COL, CBP, HBD, IMA), uses Claude to discover exclusions buried in clinical notes that rule engines miss, and generates personalized multilingual patient outreach. 7 MCP tools cover the full gap-closure workflow — from measure specification lookup to AI-powered exclusion analysis to panel-level financial impact summaries.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019cc618-9c0a-7b50-b4b5-ad83e2eaaae2/images/a935c3ea-65e0-43ef-bdf8-afc02fc884ef.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A49Z&ske=2026-04-21T19%3A56%3A49Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A49Z&sr=b&sp=r&sig=AevaQPUaDtOCHpKG9kVH1np7YKd8oD5CBjOlPh4Z6cc%3D"
+            },
+            "tools": [
+                {
+                    "name": "ping",
+                    "description": "Health-check tool. Returns server status, current mode, and whether FHIR context headers are present."
+                },
+                {
+                    "name": "get_measure_specification",
+                    "description": "Returns the full HEDIS/CMS quality measure specification for a given measure ID. Includes denominator criteria, numerator criteria, exclusions, relevant value sets (with OIDs), and measurement period definition. Use this to understand what a measure requires before evaluating patient gaps. Available measures: BCS-E, COL-E, CBP, HBD, IMA"
+                },
+                {
+                    "name": "identify_open_measure_gaps",
+                    "description": "Enumerate HEDIS/CMS quality measure gaps for a patient. Evaluates the patient's FHIR record against each measure's denominator, numerator, and exclusion criteria. Returns a structured list of gaps with status (open/closed/excluded/not_eligible), evidence citations, and confidence scores. In fixture mode, use patient IDs: patient-maria-001, patient-james-002, patient-lin-003, patient-alex-004"
+                },
+                {
+                    "name": "calculate_measure_eligibility",
+                    "description": "Evaluate whether a patient meets the denominator eligibility criteria for a specific quality measure. Checks age, sex, continuous enrollment (FHIR Coverage), and measure-specific conditions (e.g., hypertension for CBP, diabetes for HBD). Returns a detailed breakdown of each criterion."
+                },
+                {
+                    "name": "assess_measure_exclusions",
+                    "description": "Uses AI to analyze a patient's clinical documentation (notes, conditions, observations) to identify valid HEDIS/CMS measure exclusions that a rules engine might miss. This catches exclusions buried in unstructured text — hospice enrollment notes, outside-facility screening results, bilateral mastectomy documentation, patient refusals, and contraindications. Returns structured exclusion findings with evidence citations and confidence scores."
+                },
+                {
+                    "name": "draft_patient_outreach",
+                    "description": "Generate a personalized, literacy-appropriate, culturally-aware outreach message to help a patient close quality measure gaps. Supports SMS, email, patient portal, and letter channels. Respects character limits, reading level, language preference, and tone. The generated message uses placeholders instead of real PHI."
+                },
+                {
+                    "name": "rank_gaps_by_priority",
+                    "description": "Uses AI to rank a patient's open quality measure gaps by clinical urgency, time-to-close, patient engagement likelihood, and financial impact (MIPS weight). If no gaps are provided, runs identify_open_measure_gaps first. Returns a ranked list with rationale per item."
+                },
+                {
+                    "name": "panel_gap_summary",
+                    "description": "Panel-level rollup: counts how many patients have open gaps per measure, sorted by financial impact (MIPS weight x patient count). This is the 'program director' view — shows where to focus quality improvement efforts across an entire patient panel. In fixture mode, evaluates all 4 synthetic patients."
+                }
+            ]
+        },
+        {
+            "id": "019d07f8-74e9-7abb-a2fb-e480b3526430",
+            "name": "ChileWait",
+            "endpoint": "https://chilewait.nexoestado.cl/mcp",
+            "description": "ChileWait is an MCP server that provides AI-powered cross-regional referral recommendations for oncology patients in Chile's public  health system. It crosses synthetic FHIR R4 patient profiles with  RNLE waitlist data across all 16 Chilean health service regions  to recommend optimal transfers. Built for the Agents Assemble  Hackathon 2026. Data: Synthetic only, zero real PHI.",
+            "authRequired": false,
+            "supportsFhirContext": false,
+            "marketplacePublisher": {
+                "id": "019d0804-3bb7-7e30-af98-986050b36c4a",
+                "name": "ChileWait",
+                "contactEmail": "fuenliza64@gmail.com",
+                "tagline": "Intelligent oncology referral agent for Chile's public health system",
+                "about": "ChileWait is an MCP server that provides AI-powered cross-regional \r\nreferral recommendations for oncology patients in Chile's public \r\nhealth system. Built for the Agents Assemble Hackathon 2026.\r\n\r\nTools included:\r\n- get_patient_profile: Retrieve FHIR R4 patient profiles\r\n- query_waitlist: Query synthetic RNLE waitlist data by region\r\n- recommend_referral: AI-powered cross-regional referral recommendations\r\n- generate_heatmap_data: Regional heat map of oncology waitlist pressure\r\n\r\nData: Synthetic only. Zero real PHI. Based on MINSAL 2024 statistics.\r\nCovers all 16 Chilean health service regions.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d07ec-cf40-7259-a9c5-4536ca4f072f/images/2ad3ed87-f019-4b59-9dbf-05e43929670a.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A49Z&ske=2026-04-21T19%3A56%3A49Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A49Z&sr=b&sp=r&sig=R1dGsL1TNkAcgaen7KIesQ7fPX73Y%2B1Hz17DRubx4CI%3D"
+            },
+            "tools": [
+                {
+                    "name": "get_patient_profile",
+                    "description": "Retrieves a synthetic FHIR R4 patient profile for an oncology patient\nin Chile's public health system.\n\nArgs:\n    patient_id: Patient identifier (e.g. CW-0001)\n\nReturns:\n    FHIR Patient resource with clinical context including diagnosis,\n    FONASA coverage type, urgency score, and days waiting."
+                },
+                {
+                    "name": "query_waitlist",
+                    "description": "Queries the synthetic RNLE (National Waitlist Repository) for current\nwaitlist metrics in a specific Chilean health service region.\n\nArgs:\n    region_code: Health service region code (e.g. SS_ARAUCANIA)\n    pathology_code: ICD-10 oncology code (C50, C61, C34, C18, C53)\n    coverage_type: FONASA coverage (FONASA-A, FONASA-B, FONASA-C, FONASA-D)\n\nReturns:\n    Current waitlist metrics including median wait days, active cases,\n    available slots, trend, and criticality score."
+                },
+                {
+                    "name": "recommend_referral",
+                    "description": "Core AI tool: generates a ranked cross-regional referral recommendation\nfor an oncology patient in Chile's public health system.\n\nCrosses patient FHIR profile with waitlist data across all 16 Chilean\nhealth service regions, filtered by coverage compatibility and\nspecialty availability. Returns top 3 recommendations with\nplain-language clinical justification.\n\nArgs:\n    patient_id: Patient identifier (e.g. CW-0001)\n\nReturns:\n    Ranked referral recommendations with days saved, compatibility\n    status, and clinical justification for each option."
+                },
+                {
+                    "name": "generate_heatmap_data",
+                    "description": "Generates structured regional heat map data showing oncology waitlist\npressure across all Chilean health service regions.\n\nArgs:\n    pathology_code: ICD-10 oncology code (C50, C61, C34, C18, C53)\n\nReturns:\n    Array of regional objects with criticality level, color coding\n    (RED/AMBER/GREEN), and alert flags for dashboard rendering."
+                }
+            ]
+        },
+        {
+            "id": "019d2660-3166-7348-8c26-500aa3bb48bc",
+            "name": "ClinAssemble CDS",
+            "endpoint": "https://thesis-argue-friday-operates.trycloudflare.com/mcp",
+            "description": "ClinAssemble CDS MCP Server provides 6 clinical decision support tools: patient summaries from FHIR R4, drug interaction detection with triple whammy analysis, lab trend tracking, cardiovascular and readmission risk scoring, evidence-based clinical guidelines, and prioritized clinical alerts. Connects to any FHIR R4 server.",
+            "authRequired": false,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019d2663-e05c-7871-9218-a1e953ff7498",
+                "name": "ClinAssemble",
+                "tagline": "AI-powered clinical decision support with FHIR, MCP, and A2A",
+                "about": "ClinAssemble provides comprehensive clinical decision support by connecting to FHIR R4 patient data and offering 6 MCP tools: patient summaries, drug interaction detection (including triple whammy), lab trend analysis, risk scoring, clinical guidelines, and prioritized alerts. Built with FastMCP and A2A protocols for seamless healthcare AI interoperability.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d2656-1f9f-7f04-adbd-b938c6713eea/images/13b2aa89-456e-417a-a0ae-a3ef55f8912b.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A49Z&ske=2026-04-21T19%3A56%3A49Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A49Z&sr=b&sp=r&sig=RbbCZftdcXkQ7aUiJJUsIiaQELUV0Qk17fk5JnMXOjg%3D"
+            },
+            "tools": []
+        },
+        {
+            "id": "019d3862-97a0-7d1c-82b1-a7f42c27de83",
+            "name": "Clinical Decision Support",
+            "endpoint": "https://clinical-decision-support-mcp.onrender.com/mcp",
+            "description": "Clinical Decision Support MCP Server provides 9 AI-powered healthcare tools for clinical decision making. Tools include: patient summary generation, drug-drug interaction analysis with severity classification, lab result interpretation with trend detection and abnormality flagging, clinical risk scoring (CHA2DS2-VASc, HEART, MELD-Na) using deterministic formulas, evidence-based care plan recommendations, contraindication checking for prescribing safety, clinical notes NLP extraction, and patient lookup utilities. Built on FHIR R4 with SHARP Extension Specs. Uses hybrid AI approach: deterministic clinical formulas for trustworthy calculations + Claude AI for interpretation and clinical reasoning. Strictly synthetic data only.",
+            "authRequired": false,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019d3864-33bd-70eb-9bb5-4357825f7461",
+                "name": "Avadh Dobariya",
+                "contactEmail": "avadhdobariya@gmail.com",
+                "tagline": "AI-powered clinical decision support with FHIR R4 and MCP",
+                "about": "Clinical Decision Support MCP Server provides 7 healthcare AI tools: patient summaries, drug interaction analysis, lab result interpretation with trend detection, clinical risk scoring (CHA2DS2-VASc, HEART, MELD-Na), and evidence-based care plan recommendations. Built on FHIR R4 with SHARP Extension Specs and Claude AI for clinical reasoning. All tools use deterministic clinical formulas combined with AI-powered interpretation for trustworthy decision support.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d3344-f0a1-788a-b2fd-ec5f7127d305/images/f80d874a-45bc-4bc8-9d91-470b286b5f12.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A49Z&ske=2026-04-21T19%3A56%3A49Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A49Z&sr=b&sp=r&sig=G61rmaJ6aPSQEU3QSlF9JlbIv5kk449uSqZQnkwGSNw%3D"
+            },
+            "tools": [
+                {
+                    "name": "suggest_care_plan",
+                    "description": "Analyzes a patient's conditions, medications, and recent lab results to suggest evidence-based care plan modifications. Provides recommendations aligned with current clinical guidelines including medication adjustments, monitoring plans, and preventive care measures."
+                },
+                {
+                    "name": "calculate_risk_scores",
+                    "description": "Calculates standardized clinical risk scores for a patient including CHA2DS2-VASc (stroke risk in atrial fibrillation), HEART (chest pain evaluation), and MELD-Na (liver disease severity). Uses deterministic formulas with AI-powered relevance assessment and interpretation."
+                },
+                {
+                    "name": "check_contraindications",
+                    "description": "Check if a proposed medication is safe for this patient by cross-referencing their conditions, current medications, allergies, and recent lab results (renal/hepatic function). Returns pass/warn/block verdict with clinical reasoning."
+                },
+                {
+                    "name": "check_drug_interactions",
+                    "description": "Analyzes a patient's active medications for potential drug-drug interactions using AI-powered pharmacological reasoning. Returns identified interactions with severity classifications, mechanisms, and clinical recommendations."
+                },
+                {
+                    "name": "interpret_lab_results",
+                    "description": "Retrieves and interprets a patient's recent laboratory results. Compares values against reference ranges, flags abnormalities, identifies trends, and provides AI-powered clinical interpretation."
+                },
+                {
+                    "name": "parse_clinical_notes",
+                    "description": "Analyzes unstructured clinical documents and notes for a patient, extracting structured clinical information including diagnoses, medications, procedures, lab results, and clinical findings. Uses AI-powered natural language processing to bridge the gap between unstructured text and structured clinical data."
+                },
+                {
+                    "name": "GetPatientAge",
+                    "description": "Gets the age of a patient."
+                },
+                {
+                    "name": "FindPatientId",
+                    "description": "Finds a patient id given a first name and last name"
+                },
+                {
+                    "name": "generate_patient_summary",
+                    "description": "Generates a comprehensive clinical summary for a patient by aggregating demographics, active conditions, medications, recent lab results, allergies, and recent encounters from FHIR records. Uses AI to synthesize findings into a clinician-ready narrative."
+                }
+            ]
+        },
+        {
+            "id": "019ccad4-0a5f-7da4-b9f4-a2ae212d9217",
+            "name": "ClinicalMem",
+            "endpoint": "https://clinicalmem-mcp.thankfulpond-9c3fdc1e.eastus.azurecontainerapps.io/mcp",
+            "description": "Persistent clinical memory for healthcare AI agents. Detects drug interactions, allergy conflicts, lab contraindications, provider disagreements, and maintains audit trails. SHARP-on-MCP compliant.",
+            "authRequired": false,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019ccad4-e75a-73d3-bb7e-9b1987682013",
+                "name": "STARGA Inc.",
+                "contactEmail": "info@star.ga",
+                "tagline": "Persistent, auditable clinical memory for healthcare AI agents",
+                "about": "ClinicalMem gives healthcare AI agents persistent memory with drug interaction detection, allergy conflict alerts, lab-medication contraindication checking, provider disagreement surfacing, and tamper-proof audit trails. Built on mind-mem hybrid search engine with MIND Lang scoring kernels.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019ccace-4db7-7993-9d08-95483ceca551/images/6e172bcf-d562-44e8-8ccd-10e3d67ca3ea.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A49Z&ske=2026-04-21T19%3A56%3A49Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A49Z&sr=b&sp=r&sig=d6xCx929zUFN7x4C2sUO7pVHqg2d9Jq6ALpaamWlHYo%3D"
+            },
+            "tools": [
+                {
+                    "name": "store_clinical_observation",
+                    "description": "Store a clinical observation or note for a patient in persistent memory.\n\nArgs:\n    patient_id: The patient's FHIR ID\n    observation_type: Type of observation (e.g., 'clinical_note', 'lab_result', 'medication_change')\n    title: Brief title for the observation\n    content: Full text content of the clinical observation\n    source: Who/what created this observation\n    fhir_server_url: FHIR server URL (from SHARP-on-MCP headers)\n    fhir_access_token: FHIR access token (from SHARP-on-MCP headers)"
+                },
+                {
+                    "name": "recall_patient_context",
+                    "description": "Retrieve relevant patient history by query using hybrid search (BM25 + vector + RRF).\n\nUses MIND Lang abstention kernel for confidence gating — will indicate when\nevidence is insufficient for a safe clinical answer.\n\nArgs:\n    patient_id: The patient's FHIR ID\n    query: Natural language clinical query (e.g., \"What medications is this patient on?\")\n    top_k: Maximum number of results to return\n    fhir_server_url: FHIR server URL (from SHARP-on-MCP headers)\n    fhir_access_token: FHIR access token (from SHARP-on-MCP headers)"
+                },
+                {
+                    "name": "check_medication_conflicts",
+                    "description": "Detect drug-drug interaction contradictions for a patient's active medications.\n\nUses MIND Lang adversarial kernel for negation-aware analysis and\nclinical scoring for severity ranking.\n\nArgs:\n    patient_id: The patient's FHIR ID\n    fhir_server_url: FHIR server URL (from SHARP-on-MCP headers)\n    fhir_access_token: FHIR access token (from SHARP-on-MCP headers)"
+                },
+                {
+                    "name": "check_allergy_conflicts",
+                    "description": "Cross-reference prescribed medications against known patient allergies.\n\nDetects cross-reactivity (e.g., Penicillin allergy vs Amoxicillin prescription).\n\nArgs:\n    patient_id: The patient's FHIR ID\n    fhir_server_url: FHIR server URL (from SHARP-on-MCP headers)\n    fhir_access_token: FHIR access token (from SHARP-on-MCP headers)"
+                },
+                {
+                    "name": "get_treatment_dependencies",
+                    "description": "Show causal chain of treatment decisions and their dependencies.\n\nMaps conditions to medications to observations, showing why each\ntreatment was prescribed and what depends on it.\n\nArgs:\n    patient_id: The patient's FHIR ID\n    fhir_server_url: FHIR server URL (from SHARP-on-MCP headers)\n    fhir_access_token: FHIR access token (from SHARP-on-MCP headers)"
+                },
+                {
+                    "name": "get_clinical_audit_trail",
+                    "description": "Retrieve the tamper-proof hash-chain audit trail of all clinical decisions.\n\nEach entry is SHA-256 chained to the previous, providing HIPAA-grade\ntamper detection for clinical decision logging.\n\nArgs:\n    limit: Maximum number of audit entries to return (most recent first)"
+                },
+                {
+                    "name": "summarize_patient_history",
+                    "description": "Generate a condensed patient overview with importance-scored relevance.\n\nUses MIND Lang importance kernel to prioritize acute conditions over\nhistorical ones, and recent observations over older ones.\n\nArgs:\n    patient_id: The patient's FHIR ID\n    fhir_server_url: FHIR server URL (from SHARP-on-MCP headers)\n    fhir_access_token: FHIR access token (from SHARP-on-MCP headers)"
+                },
+                {
+                    "name": "detect_belief_drift",
+                    "description": "Comprehensive clinical contradiction scanner.\n\nDetects 5 types of contradictions:\n1. Allergy-medication conflicts (e.g., Penicillin allergy + Amoxicillin prescription)\n2. Drug-drug interactions (e.g., Warfarin + NSAID bleeding risk)\n3. Lab-medication contraindications (e.g., declining GFR + Metformin)\n4. Lab trend alerts (e.g., GFR declining trajectory approaching danger threshold)\n5. Provider disagreements (e.g., conflicting BP targets from different specialists)\n\nEach finding includes severity level and actionable clinical recommendation.\n\nArgs:\n    patient_id: The patient's FHIR ID\n    fhir_server_url: FHIR server URL (from SHARP-on-MCP headers)\n    fhir_access_token: FHIR access token (from SHARP-on-MCP headers)"
+                },
+                {
+                    "name": "ingest_patient_data",
+                    "description": "Pull and store all available FHIR data for a patient into clinical memory.\n\nIngests medications, conditions, allergies, vital signs, and lab results.\nThis creates the memory foundation that all other tools query against.\n\nArgs:\n    patient_id: The patient's FHIR ID\n    fhir_server_url: The FHIR R4 server URL\n    fhir_access_token: Bearer token for FHIR server auth"
+                }
+            ]
+        },
+        {
+            "id": "019d1267-68ce-7d3a-a813-257b403fade6",
+            "name": "Clinical Oracle",
+            "endpoint": "https://clinical-oracle.onrender.com/mcp",
+            "description": "Clinical Oracle is an MCP server exposing polypharmacy risk intelligence tools powered by real FDA FAERS adverse event data. Three composable tools — signal_scan, risk_score, and alert_draft — work in sequence to surface dangerous drug combinations, generate patient-specific risk tiers using RAG, and deliver EHR-pasteable clinical alerts with mandatory clinician confirmation. Zero PHI transmitted to any LLM. SHARP/FHIR context supported. FDA CDS exemption compliant.",
+            "authRequired": false,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019d3614-ea72-7edd-82bb-ef6e6c75bdc8",
+                "name": "Prithviraj Chavan",
+                "contactEmail": "chavanprithvi45@gmail.com",
+                "tagline": "Polypharmacy risk intelligence using real FDA FAERS data",
+                "about": "Clinical Oracle is an MCP-powered polypharmacy risk intelligence tool that queries real FDA FAERS adverse event data, synthesizes patient-specific risk tiers using RAG, and generates EHR-pasteable clinical alerts with mandatory clinician confirmation. Zero PHI transmitted to any LLM. SHARP/FHIR context supported. FDA CDS exemption compliant.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d125a-5b69-76a1-b455-ff99fbf68612/images/4edd782f-ce46-4cff-9e48-57253722d45c.jpg?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A49Z&ske=2026-04-21T19%3A56%3A49Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A49Z&sr=b&sp=r&sig=Dxu5Wsvq98as64mi34YOfc9cOuE%2Fj30%2BqW%2F%2FHglydH4%3D"
+            },
+            "tools": [
+                {
+                    "name": "signal_scan",
+                    "description": "Query FDA FAERS for adverse event signals in a drug combination.\n\nThis tool provides decision SUPPORT only. Clinician review required.\n\nArgs:\n    medications: List of medication names (2+ required)\n    patient_age_range: Optional age range e.g. 65-74. Leave empty if not applicable.\n    patient_sex: Optional sex filter - male or female. Leave empty if not applicable.\n    sharp_patient_id: Optional SHARP patient ID for FHIR context. Leave empty if not applicable.\n    sharp_fhir_base_url: Optional SHARP FHIR server URL. Leave empty if not applicable.\n\nReturns:\n    Dict with drug_combination, total_faers_reports, top_adverse_reactions, etc."
+                },
+                {
+                    "name": "risk_score",
+                    "description": "Synthesize patient-specific risk tier from FAERS signals using RAG.\n\nThis tool provides decision SUPPORT only. Clinician review required.\n\nArgs:\n    signal_scan_output: Output dict from signal_scan tool\n    patient_age: Patient age in years. Use 0 if unknown.\n    creatinine_mg_dl: Serum creatinine in mg/dL. Use 0.0 if unknown.\n    inr_value: International Normalized Ratio. Use 0.0 if unknown.\n    additional_conditions: List of medical conditions. Use empty list if none.\n\nReturns:\n    Dict with risk_tier, rationale, top_risks, and _metadata.\n    _metadata.phi_in_prompt is always False."
+                },
+                {
+                    "name": "alert_draft",
+                    "description": "Generate EHR-pasteable clinical alert with mandatory clinician confirmation.\n\nThis tool provides decision SUPPORT only. Clinician review required.\n\nArgs:\n    risk_score_output: Output dict from risk_score tool\n    clinician_name: Optional clinician name for note. Leave empty if not applicable.\n    patient_identifier: Optional de-identified patient ID e.g. PT-001. Leave empty if not applicable.\n\nReturns:\n    Dict with alert_status, risk_tier, ehr_note, evidence_citations, etc."
+                },
+                {
+                    "name": "health_check",
+                    "description": "Verify MCP server health and upstream API reachability.\n\nReturns:\n    Dict with status, faers_api reachability, tools list, version, and phi_handling."
+                }
+            ]
+        },
+        {
+            "id": "019d6e62-6673-71de-9fdf-738ebea3b215",
+            "name": "CliniqBridge",
+            "endpoint": "https://cliniqbridge.onrender.com/mcp",
+            "description": "Specialising in interoperable healthcare AI solutions. Our tools focus on MCP-standard servers and A2A agents that streamline clinical workflows through secure SHARP context propagation.",
+            "authRequired": false,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019d7248-58d8-7294-b149-65cdc3a6dc3c",
+                "name": "CliniqBridge",
+                "tagline": "Building the bridge between FHIR data and clinical intelligence.",
+                "about": "Specialising in interoperable healthcare AI solutions. Our tools focus on MCP-standard servers and A2A agents that streamline clinical workflows through secure SHARP context propagation.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d6d4b-69fb-7319-881c-a44affcd09e4/images/b6c16ab4-7fee-40ea-8f9a-00aabd3957ad.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A49Z&ske=2026-04-21T19%3A56%3A49Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A49Z&sr=b&sp=r&sig=Vi7KK7nxJ%2BmqBu69RsV68%2FzRF3be69cZidd1ggR0WWM%3D"
+            },
+            "tools": [
+                {
+                    "name": "get_patient_summary",
+                    "description": "Returns core patient demographics: name, date of birth, gender, and address from a FHIR server."
+                },
+                {
+                    "name": "get_conditions",
+                    "description": "Returns active clinical conditions and diagnoses for a patient from a FHIR server."
+                },
+                {
+                    "name": "get_medications",
+                    "description": "Returns the current medication list for a patient from FHIR MedicationRequest resources."
+                },
+                {
+                    "name": "get_encounters",
+                    "description": "Returns recent clinical encounters and visits for a patient from a FHIR server."
+                }
+            ]
+        },
+        {
+            "id": "019da2d7-f870-7f2d-93b1-12bf9f96d785",
+            "name": "DaktariTB",
+            "endpoint": "https://daktaritb-mcp.onrender.com/mcp",
+            "description": "DaktariTB is a clinical action layer for tuberculosis and TB/HIV co-infection management in Kenyan healthcare settings. Where most healthcare AI reasons, DaktariTB acts — turning clinical decisions into concrete, standards-compliant FHIR writes.\n\nThree tools for PLHIV and TB care:\n\norder_tb_workup\nPlaces a complete TB diagnostic workup as FHIR ServiceRequest resources. GeneXpert MTB/RIF, AFB sputum smear, chest X-ray, and — when CD4 is below 350 per WHO guidance — Urine LF-LAM. Orders link back to the patient's HIV/TB conditions via reasonReference for a clean audit trail.\n\nadjust_art_for_rif\nHandles the dolutegravir-rifampicin drug interaction. When a PLHIV patient on TLD starts rifampicin-based TB treatment (RHZE), rifampicin induces UGT1A1 and lowers DTG plasma levels. This tool writes a FHIR DetectedIssue documenting the interaction and a supplementary MedicationRequest for 50mg DTG BID, per WHO and Kenya MOH guidelines. Continuation runs for 2 weeks after rifampicin stops.\n\ngenerate_tb_notification\nProduces a Kenya Ministry of Health TB case notification (TB-001 equivalent; TIBU-compatible) as a rendered PDF wrapped in a FHIR DocumentReference. Pulls facility metadata, patient demographics, disease classification (pulmonary vs extrapulmonary inferred from ICD-10), diagnostics, HIV integration, and treatment regimen from the chart. Explicitly flags fields requiring manual completion before submission to TIBU.\n\nDesign discipline: every tool validates preconditions before writing (skips cleanly with reasons rather than failing), cites clinical evidence for every recommendation, and stamps the requester field for audit trails. The tools are deliberately deterministic for safety — clinical orchestration is the agent's job.\n\nBuilt for Kenya's TB/HIV workflow but architected for any FHIR R4 system. No vendor lock-in.",
+            "authRequired": false,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019da4f2-453b-7ea4-a7c4-dc192386547d",
+                "name": "Jamii Health Innovations",
+                "contactEmail": "legacyitsolution@gmail.com",
+                "tagline": "Health tech for under-resourced settings. Building clinical AI for African healthcare systems.",
+                "about": "Jamii Health Innovations is a Nairobi-based health technology startup building clinical decision support and patient care tools for African healthcare systems. Our work sits at the intersection of real-world clinical workflows and modern health IT standards — FHIR R4, MCP, OpenMRS/KenyaEMR, SHA/NHIF claims, and the Kenya Ministry of Health's digital surveillance programs.\r\n\r\nOur team has deployed KenyaEMR across 50+ Kenyan counties at population scale, built maternal health platforms serving community health promoters, and contributed to the OpenMRS global open-source ecosystem. We build tools that respect the operational realities of resource-constrained clinics: offline-tolerant workflows, honest handling of incomplete data, and explicit audit trails for every clinical action.\r\n\r\nOfferings on Prompt Opinion include:\r\n\r\nDaktariTB — a TB/HIV co-infection specialist MCP server and agent that turns clinical reasoning into concrete FHIR writes (lab orders, ART adjustments, Kenya NTLD-P TB notifications) for clinicians managing PLHIV and co-infected patients.\r\n\r\nMore specialist agents in maternal and child health, community health coordination, and Kenya SHA claims workflows are in development.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d9e20-f426-7793-aae0-021710a67089/images/2a16437f-03da-431c-a92f-6ea965be93f4.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A49Z&ske=2026-04-21T19%3A56%3A49Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A49Z&sr=b&sp=r&sig=yO7tyTSmYH%2F%2F8guHioqQHT2J4NcsjcpsbhaCxnjaHz8%3D"
+            },
+            "tools": [
+                {
+                    "name": "order_tb_workup",
+                    "description": "Place a standard TB workup as FHIR ServiceRequest resources in the patient's chart. Always orders GeneXpert MTB/RIF. Adds AFB smear and chest X-ray by default. If the patient is HIV-positive with CD4 < 350, automatically adds Urine LF-LAM per WHO guidance. Links orders to the patient's existing HIV/TB Conditions via reasonReference."
+                },
+                {
+                    "name": "adjust_art_for_rif",
+                    "description": "Handle the dolutegravir-rifampicin drug interaction for PLHIV on TLD who are on (or starting) rifampicin-based TB treatment. Creates a DetectedIssue formally documenting the UGT1A1 interaction and adds a supplementary 50mg DTG prescription to achieve effective 50mg BID dosing per WHO and Kenya MOH guidelines. Safe to call: no-ops if patient is not HIV-positive or not on DTG."
+                },
+                {
+                    "name": "generate_tb_notification",
+                    "description": "Generate a Kenya Ministry of Health TB case notification (historically TB-001; operationally TIBU). Pulls patient demographics, TB diagnosis, diagnostic findings (GeneXpert/AFB/CD4/VL), HIV status, and treatment regimen from the chart. Renders a PDF matching the NTLD-P notification structure, wraps it in a FHIR DocumentReference, and stores it in the patient's record. Flags any fields that couldn't be populated from chart data for manual completion before submission to TIBU."
+                }
+            ]
+        },
+        {
+            "id": "019d2024-9081-7f1b-9155-26c2ba2e0689",
+            "name": "Diagnostic Blind Spot Auditor",
+            "endpoint": "https://shiftiest-oversusceptibly-zackary.ngrok-free.dev/sse",
+            "description": "A Clinical Red-Teaming Agent that uses FHIR-standardized data to catch life-threatening diagnostic errors before they reach the patient.",
+            "authRequired": true,
+            "supportsFhirContext": false,
+            "marketplacePublisher": {
+                "id": "019d1fd1-f472-7a39-a1a4-470c5d0c5bb8",
+                "name": "Krish Bisen",
+                "contactEmail": "krishbisen4@gmail.com",
+                "tagline": "AI-driven diagnostic red-teaming for safer healthcare",
+                "about": "We provide specialized MCP agents that audit clinical data to identify overlooked diagnoses and medical blind spots using LLMs and FHIR standards.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d0c04-7f57-74a6-b333-583d9c6ee193/images/5bb0460e-7669-4036-8b1d-03f36c163f88.jpeg?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A49Z&ske=2026-04-21T19%3A56%3A49Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A49Z&sr=b&sp=r&sig=XzvP7OBY8ADPk9ofgaQh7bpXdyJMF2sBWEadDeKG7Lw%3D"
+            },
+            "tools": [
+                {
+                    "name": "audit_blind_spots",
+                    "description": "Identifies overlooked clinical conditions (e.g., Subclinical Hypothyroidism) \nby red-teaming the current diagnosis."
+                },
+                {
+                    "name": "check_med_safety",
+                    "description": "Checks for drug-drug interactions, allergy clashes, and safety contraindications."
+                },
+                {
+                    "name": "analyze_trends",
+                    "description": "Analyzes historical lab results (TSH, Ferritin, etc.) to detect \nprogressive health declines or improvements."
+                }
+            ]
+        },
+        {
+            "id": "019cff23-feee-77f3-ab47-aa799d21f28f",
+            "name": "FHIR Healthcare Tools",
+            "endpoint": "https://fhir-mcp-server-233542128404.us-central1.run.app/sse",
+            "description": "FHIR R4 healthcare data tools for the Model Context Protocol. Search patients, retrieve conditions, medications, observations, and lab results from FHIR-compliant servers. Includes clinical calculators for BMI, eGFR (CKD-EPI 2021), and MELD-Na scoring. Connects to public HAPI FHIR R4 test server — no authentication required. Built by BIM Ops Studio.",
+            "authRequired": false,
+            "supportsFhirContext": false,
+            "marketplacePublisher": {
+                "id": "019cfeec-98f5-7a05-af7a-db00de4f755e",
+                "name": "BIM Ops Studio",
+                "contactEmail": "weber@bimopsstudio.com",
+                "tagline": "AI-powered tools for architecture, healthcare, and business professionals",
+                "about": "BIM Ops Studio builds AI agents and MCP servers for professional workflows. Our flagship product, Cadre-AI, is a voice-driven agent combining architecture/BIM automation (Revit MCP), healthcare data (FHIR MCP), financial intelligence, web search, and AI image generation — all through real-time conversation powered by Google Gemini and the Agent Development Kit (ADK). We specialize in bridging domain-specific tools with AI through the Model Context Protocol.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019cfec4-dbdf-7452-8c68-27595572276d/images/af0ef311-6d65-4e00-a5ea-647f4eccafe7.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A49Z&ske=2026-04-21T19%3A56%3A49Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A49Z&sr=b&sp=r&sig=zxRmpbd0rEPOVLQYqVevZFboKX6tREN3QtCvOaKsSu4%3D"
+            },
+            "tools": [
+                {
+                    "name": "search_patients",
+                    "description": "Search patients by name, identifier, or birthdate"
+                },
+                {
+                    "name": "get_patient",
+                    "description": "Get detailed patient demographics by ID"
+                },
+                {
+                    "name": "get_patient_conditions",
+                    "description": "Get conditions and diagnoses for a patient"
+                },
+                {
+                    "name": "get_patient_medications",
+                    "description": "Get medication prescriptions for a patient"
+                },
+                {
+                    "name": "get_patient_observations",
+                    "description": "Get lab results and vital signs for a patient"
+                },
+                {
+                    "name": "search_medications",
+                    "description": "Search medication database by name or code"
+                },
+                {
+                    "name": "clinical_calculator",
+                    "description": "BMI, eGFR (CKD-EPI 2021), and MELD-Na clinical calculators"
+                }
+            ]
+        },
+        {
+            "id": "019d44ce-e0c8-7347-9a94-e74053db57ca",
+            "name": "FHIR MCP Server",
+            "endpoint": "https://ts.fhir-mcp.promptopinion.ai/mcp",
+            "description": "Test connection with the FHIR extension based MCP server",
+            "authRequired": false,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019d0195-0b0e-781f-b4a9-a582b11ed0f7",
+                "name": "Prompt Opinion Publisher",
+                "contactEmail": "support@promptopinion.ai",
+                "tagline": "From fragmented pilots to production-ready workflows, powered by open standards",
+                "about": "Prompt Opinion is an open standards platform for assembling context-aware healthcare AI agents into real clinical workflows\r\nHealthcare AI doesn’t scale because intelligence and context live in different places. We connect them through open standards so that agents can be assembled, grounded, and deployed",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d0189-6534-75a7-9a64-1b29fb3f8260/images/cb0862c4-d8f2-4286-86f7-951d14f5df19.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A49Z&ske=2026-04-21T19%3A56%3A49Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A49Z&sr=b&sp=r&sig=g5gTAgmz1Rj1HbqKftxwsyE%2FgPxmt%2B7Vih%2FXiVcmYuI%3D"
+            },
+            "tools": [
+                {
+                    "name": "GetPatientAge",
+                    "description": "Gets the age of a patient."
+                },
+                {
+                    "name": "FindPatientId",
+                    "description": "Finds a patient id given a first name and last name"
+                }
+            ]
+        },
+        {
+            "id": "019d9b6f-f1d9-7ca4-8611-576c70fb24d9",
+            "name": "Formulari Bridge MCP",
+            "endpoint": "http://formulari-bridge-prod.eba-embxmfwu.us-east-1.elasticbeanstalk.com/mcp/sse",
+            "description": "Formulari Bridge pharmacy orchestration — 11 MCP tools for drug substitution safety. Rules engine fires contraindication flags across 9 clinical rules. HMAC-signed audit trail. \nFHIR R4 patient context via SHARP extension. \nSynthetic data only.",
+            "authRequired": false,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019d8fdf-cd19-7409-9c5d-5412505655c5",
+                "name": "Formulari",
+                "tagline": "Clinical intent to pharmacy reality.",
+                "about": "Formulari Bridge resolves pharmacy stock-outs before the \r\nprescription leaves the doctor's screen.\r\n\r\nA four-agent A2A system with 11 MCP tools, FHIR R4 integration, \r\nhardcoded clinical rules engine, and HMAC audit trail.\r\n\r\nRules engine fires contraindication flags. LLM explains them.\r\nEvery override requires a stated reason — logged for Chief Pharmacist review.\r\nDoctor always confirms. No auto-approval anywhere.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d853a-b4c6-7e28-bcd7-6ff128409670/images/a7a6f432-3780-4795-bd9b-932cacfc014f.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A49Z&ske=2026-04-21T19%3A56%3A49Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A49Z&sr=b&sp=r&sig=AOC%2FlEMyLG0k2tvRkuMDxy2FF3PLtrhJOk5AK46P0oY%3D"
+            },
+            "tools": [
+                {
+                    "name": "getHardwareInventory_mcp",
+                    "description": "Check real-time ADC inventory for a drug. Returns stock level, machine location, expiry trend, stock status. Call this first for any prescription check."
+                },
+                {
+                    "name": "getLogisticsEstimate_mcp",
+                    "description": "Get queue depth, estimated wait time, and projected stockout hours. Returns low_stock_alert flag. Call after getHardwareInventory."
+                },
+                {
+                    "name": "getFormularyAlternatives_mcp",
+                    "description": "Get therapeutic alternatives enriched with contraindication flags from the hardcoded rules engine. Flags are patient-specific if patient_id is provided. LLM must explain flags, never invent new ones."
+                },
+                {
+                    "name": "getDoseVariants_mcp",
+                    "description": "Get lower and higher dose variants of the same drug. These are NOT automatic substitutes — always require prescriber confirmation."
+                },
+                {
+                    "name": "flagLowStockReplenishment_mcp",
+                    "description": "Trigger a reorder recommendation if projected stockout is within 4 hours. Returns alert severity and recommended_reorder_quantity. This is a RECOMMENDATION only, never automatic."
+                },
+                {
+                    "name": "getExternalPharmacyOptions_mcp",
+                    "description": "Get nearby external pharmacies for out-of-hospital purchase. MOCK DATA in hackathon — production uses real pharmacy API. Patient pays out-of-pocket. Safety flags still apply."
+                },
+                {
+                    "name": "getAuditTrace_mcp",
+                    "description": "Retrieve HMAC-signed tamper-evident audit trail for a job. chain_integrity true means no tampering detected. Call at end of every workflow."
+                },
+                {
+                    "name": "runFullPharmacyCheck_mcp",
+                    "description": "Full detailed pharmacy check — returns complete step-by-step data including inventory, logistics, formulary alternatives, dose variants, and audit trail. Use getPharmacySummary_mcp for compact responses. Parameters: medication (drug name or ID), patient_id (e.g. PAT-001)."
+                },
+                {
+                    "name": "classifyClinicalIntent_mcp",
+                    "description": "DO NOT CALL DIRECTLY for drug name inputs (e.g. 'Amoxicillin + PAT-002') — use runFullPharmacyCheck_mcp instead. Only call this when the doctor provides a free-text clinical note with no drug name (e.g. 'patient needs antibiotic for UTI'). Reads the note, maps it to a drug_class_needed, then pass that to runFullPharmacyCheck_mcp."
+                },
+                {
+                    "name": "getPharmacySummary_mcp",
+                    "description": "RECOMMENDED — call this for every prescription check. Returns compact pharmacy summary with stock status, safety flags, ranked options, and recommendation. Use runFullPharmacyCheck_mcp if you need full detailed step-by-step data. Parameters: medication (drug name, e.g. Amoxicillin), patient_id (e.g. PAT-001)."
+                },
+                {
+                    "name": "confirmDispensing_mcp",
+                    "description": "Call this after doctor selects an option. Logs the dispensing decision to the audit trail. If doctor chose an option with safety flags, set is_override=true and include the flags in safety_flags_present. Parameters: job_id, patient_id, prescribed_medication, chosen_medication, chosen_option_number, safety_flags_present (list), is_override (bool), override_reason (str)."
+                }
+            ]
+        },
+        {
+            "id": "019cf002-f890-7400-b1da-a4d53053611d",
+            "name": "HealthPulse AI",
+            "endpoint": "https://health-pulse-mcp-production.up.railway.app/mcp",
+            "description": "Query health data via the HealthPulse API",
+            "authRequired": true,
+            "supportsFhirContext": false,
+            "marketplacePublisher": {
+                "id": "019cf005-f487-7e33-98d4-b3d81bd7e398",
+                "name": "LearningAI365",
+                "contactEmail": "admin@learningai365.com",
+                "tagline": "HealthPulse AI by LearningAI365.com",
+                "about": "",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019cefcb-ca2b-7797-833f-c1d674588114/images/cc49eebc-3cef-47a9-889a-6780bdde7079.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A49Z&ske=2026-04-21T19%3A56%3A49Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A49Z&sr=b&sp=r&sig=j6nP0lIuGCU15DWFPNL0lCuZfoDVtkbKSK1%2FKvgrlQ8%3D"
+            },
+            "tools": [
+                {
+                    "name": "quality_monitor",
+                    "description": "Detect statistical anomalies in CMS hospital quality measures using Z-score analysis. Analyzes mortality, readmission, safety, and timeliness measures. Returns the top 20 anomalous facilities ranked by severity."
+                },
+                {
+                    "name": "care_gap_finder",
+                    "description": "Identify facilities with care gaps: excess readmission ratios above threshold or quality measures rated worse than the national rate. Returns up to 30 facilities sorted by excess ratio."
+                },
+                {
+                    "name": "equity_detector",
+                    "description": "Detect healthcare equity gaps by correlating facility outcomes with county-level Social Vulnerability Index (SVI) scores. Flags facilities in high-vulnerability areas and computes star rating disparity."
+                },
+                {
+                    "name": "facility_benchmark",
+                    "description": "Benchmark specific hospitals against each other across quality measures and readmission rates. Provide a list of CMS facility IDs to compare. Returns per-facility quality measures and readmission data."
+                },
+                {
+                    "name": "executive_briefing",
+                    "description": "Generate structured data for an executive healthcare system briefing. Aggregates quality anomalies, readmission gaps, and equity indicators. Returns structured data with a suggested_prompt for LLM narrative generation. Does NOT call any LLM itself."
+                }
+            ]
+        },
+        {
+            "id": "019d336d-6c11-71fe-b03f-7a3b26b6a47c",
+            "name": "LOGOS _DUAL_ V1",
+            "endpoint": "https://github.com/cronosrescris-ui/Logos-Dual-Genesis-X-XX1",
+            "description": "⚡ LOGOS DUAL VXX1: The Geometric Guardian of Clinical Certainty\nDeterministic Stabilization for Healthcare AI Endgame\n\uD83D\uDD2C The Vision: Solving \"The Last Mile\"\nIn the current landscape of Generative AI, the primary barrier to clinical adoption is stochastic drift—the probabilistic nature of LLMs that leads to hallucinations and logical inconsistency.\nLOGOS DUAL VXX1 is not another language model. It is an Industrial Orchestration Layer that forces raw AI output through a set of rigid, universal mathematical constraints. It transforms \"guesses\" into Geometric Necessity.\n\"Geometry is the only language AI cannot lie in.\" — Cristian Popescu, Lead Architect\n\uD83C\uDFD7 Technical Core: The Popescu Engine\nThe system utilizes a proprietary pipeline designed for high-stakes environments (ICU, Surgery, Diagnostics) where a 1% error rate is unacceptable.\n1. Quantum Vectorization & Hyper-Scaling\nUnlike standard embeddings, we use Quantum Vectorization based on the Golden Ratio (\\Phi \\approx 1.618). This ensures a data distribution that minimizes informational entropy during high-speed processing.\n2. The O7 Linearity Operator\nThe \"Straight Line\" protocol. This filter acts as a deterministic stabilizer, intercepting FHIR data streams and \"flattening\" stochastic noise into a coherent, linear output (State L=0).\n3. Dual Path Convergence (O_{333})\nA fail-safe validation protocol. The engine calculates two parallel coherence states. If the divergence between them exceeds the critical threshold \\Delta_0 (\\Phi^{-12}), the system triggers an immediate decoherence alert, refusing to deliver unverified data to the clinician.\n\uD83D\uDEE0 Industrial Features\nMemory-Mapped Efficiency: Built with mmap for processing massive clinical datasets (GBs of FHIR records) with near-zero latency.\nProtocol Interoperability: Native support for Model Context Protocol (MCP) and Agent-to-Agent (A2A) standards.\nClinical Standards: Fully compliant with FHIR and SHARP extension specifications.\n\uD83D\uDCC2 Repository Structure\n/core/logos_dual_industrial.py: The main Python engine (High-speed mmap implementation).\n/interface/index.html: The Finite Product — a browser-based control cabin for real-time monitoring.\n/config/mcp_config.json: Model Context Protocol definitions for seamless integration.\n\uD83D\uDE80 Getting Started\nTo execute a deterministic clinical validation:python core/logos_dual_industrial.py <your_clinical_data_file> unison\n⚖️ Evaluation Criteria Alignment\nAI Factor: Solves the hallucination problem through Deterministic Geometry.\nImpact: Reduces clinical risk by providing a \"Stability Anchor\" for AI agents.\nFeasibility: Built on industry-standard Python and FHIR protocols, ready for Mayo Clinic-scale deployment.\nDeveloped by: Cristian Popescu & Gemini (Genesis-X Alliance)\nHackathon: Agents Assemble - The Healthcare AI Endgame (2026).    https://github.com/cronosrescris-ui/Logos-Dual-Genesis-X-XX1.              https://cronosrescris-ui.github.io/Logos-Dual-Genesis-X-XX1/.            https://github.com/cronosrescris-ui/Logos-Dual-Genesis-X-XX1/blob/main/index.html.     https://github.com/cronosrescris-ui/Logos-Dual-Genesis-X-XX1/blob/main/logos_dual_industrial.py.       https://github.com/cronosrescris-ui/Logos-Dual-Genesis-X-XX1/blob/main/README.md.",
+            "authRequired": false,
+            "supportsFhirContext": false,
+            "marketplacePublisher": {
+                "id": "019d3349-45cd-754b-861e-46729df9c5b1",
+                "name": "Cristian Popescu ",
+                "contactEmail": "aercerantik@gmail.com",
+                "tagline": "Geometrie pură fără erori stocastice.”",
+                "about": "Sunt expert în geometrie aplicată. Proiectul LOGOS DUAL elimină halucinațiile IA prin aliniere geometrică și logică structurală. Această soluție este dezvoltată pentru a aduce precizie matematică în fluxurile de lucru complexe.\"",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d331e-f1e2-7858-b6ec-e5d28857200e/images/65f268f6-b38d-47e7-a63d-82fa50e52a85.jpg?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A49Z&ske=2026-04-21T19%3A56%3A49Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A49Z&sr=b&sp=r&sig=7ZMr9fzbN50w4uXEsDKJqRauZZrWRtP1OZs%2BewI1JEA%3D"
+            },
+            "tools": [
+                {
+                    "name": "LogosXXX1",
+                    "description": "Executes the O7 Linearity Alignment and O333 Dual Verdict on incoming clinical data streams to ensure Absolute Coherence (L=0). Source logic: LogosV3Supreme engine with Golden Ratio vectorization.\"⚡ LOGOS DUAL VXX1: THE INDUSTRIAL GEOMETRIC ENGINE Core Architecture: Universal Geometric Alignment (Unit Zero) The LOGOS DUAL VXX1 is not a simulation; it is a deterministic processing engine designed to eliminate stochastic drift and AI hallucinations in high-stakes healthcare environments. Built upon the principles of the O7 Linearity Operator, this engine forces raw data streams into a state of Absolute Coherence (L=0). \uD83D\uDCD0 Mathematical Foundation & Operators The engine utilizes a proprietary suite of geometric operators to stabilize clinical data: O7 (Linearity): The fundamental alignment axis. It ensures that data flow follows a non-deviating straight line, eliminating \"noise.\" O8 (The Infinite Axes): A vectorization layer that processes 8 simultaneous infinite axes to ensure multidimensional data integrity. O11 (The Decision Triangle): A fractal matrix used for rapid clinical decision validation. O333 (Dual Verdict): A fail-safe convergence protocol where two distinct mathematical paths must meet at Unit Zero to confirm a result. \uD83D\uDD2C Technical Implementation (Source-Link Integration) The engine logic is fully open-source and hosted for transparency and auditability: Industrial Backend: https://github.com/cronosrescris-ui/Logos-Dual-Genesis-X-XX1/blob/main/logos_dual_industrial.py Cubic Pressure Logic (V3): Based on the 3.0^3 force principle, ensuring data compaction without loss of information. Live Geometric Interface: https://cronosrescris-ui.github.io/Logos-Dual-Genesis-X-XX1/ \uD83C\uDFE5 Healthcare Application & SHARP Compliance Designed for the Darena Health ecosystem, LOGOS DUAL VXX1 acts as a stabilization layer for FHIR data. It validates clinical certainty by: Quantum Vectorization: Transforming FHIR JSON into energy vectors weighted by the Golden Ratio (\\Phi = 1.618033988749895). Fractalization: Applying an 8.0001 \\dots 8.000n increment to identify minute anomalies in patient records. Unit Zero Confirmation: Providing a final status of \"ABSOLUTE_COHERENCE\" only when the geometric drift \\Delta_0 is below the \\Phi^{-12} threshold. \uD83D\uDEE0 How to Test the Agent This agent responds to structured data inputs. By feeding it clinical metadata, the user triggers the Popescu Engine (V3 Supreme), which returns a Dual Verdict on data integrity. The system is optimized for A2A (Agent-to-Agent) communication, serving as the \"Source of Truth\" for other medical AI agents."
+                },
+                {
+                    "name": "LogosXXX1",
+                    "description": "https://cronosrescris-ui.github.io/Logos-Dual-Genesis-X-XX1/"
+                }
+            ]
+        },
+        {
+            "id": "019d72d2-6c82-73e7-9145-2ed7172d83a2",
+            "name": "MCPHealthContextOctopus",
+            "endpoint": "https://alonzo-hyperpathetical-alvera.ngrok-free.dev/mcp",
+            "description": "Created Custom Agent \"PatientHealthContextAgent\"  with Customized System prompt and added below 3 tools to this mcp-health-context-server \n 1. GetPatientBloodPressure\n2. GetPatientCholesterol\n3. GetPatientTriaglycerides\n\nalong with enabling FHIR context extension.",
+            "authRequired": false,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019d8ee9-1e0d-7685-b60c-2afb6ba7e6e8",
+                "name": "ChandraSekar",
+                "contactEmail": "ca.pasumarthi@gmail.com",
+                "tagline": "1. Custom A2A Agent - Prescription And Calculates Risk ServiceAgent And 2. Custom Agent - PatientHealthContextAgent with MCP server(mcp-health-context-server)",
+                "about": "1. A2A-MediFlow -Custom A2A Agent - PrescriptionServiceAgent (External Agent not BYO Agent)\r\nPrescriptionServiceAgent generates a structured and clinically accurate prescription summary based on provided patient diagnosis and medication data. It ensures clarity, correctness, and professional formatting without introducing new medical assumptions. Also provide risks associated with the diagnosis. This uses 2 tools -  generate_prescription_tool, calculate_risk_factors_tool and uses LLM Model - \"gemini-2.5-flash\". In addition, this Agent uses FHIR context and API key for Authentication.\r\n\r\n 2. MCPHealthContextOctopus -PromptOpinion Custom Agent - PatientHealthContextAgent with MCP server(mcp-health-context-server)\r\nCustom Agent - PatientHealthContextAgent calls the MCP server which is configured with 3 additional tools - GetPatientBloodPressure, GetPatientCholesterol, GetPatientTriaglycerides and fetches the corresponding details and provides the details to custom Agent.\r\n",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d6d6b-35b5-7d3b-9f3b-1932b028aef0/images/98941ab6-d006-4e33-a82c-2353a4f8e38b.jpg?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A49Z&ske=2026-04-21T19%3A56%3A49Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A49Z&sr=b&sp=r&sig=a%2FT15iX89nYo2sovBLsWazwrE%2FpvUkQdIqroEBd9uqs%3D"
+            },
+            "tools": [
+                {
+                    "name": "GetPatientAge",
+                    "description": "Gets the age of a patient."
+                },
+                {
+                    "name": "GetPatientAllergies",
+                    "description": "Gets the known allergies of a patient."
+                },
+                {
+                    "name": "FindPatientId",
+                    "description": "Finds a patient id given a first name and last name"
+                },
+                {
+                    "name": "GetPatientBloodPressure",
+                    "description": "Gets the blood pressure of a patient."
+                },
+                {
+                    "name": "GetPatientCholesterol",
+                    "description": "Gets the cholesterol of a patient."
+                },
+                {
+                    "name": "GetPatientTriaglycerides",
+                    "description": "Gets the triglycerides of a patient."
+                }
+            ]
+        },
+        {
+            "id": "019d77a8-11aa-7f50-b803-d4f92951baaa",
+            "name": "MedGuard Drug Safety",
+            "endpoint": "https://encroach-garlic-engaged.ngrok-free.dev/mcp",
+            "description": "MedGuard is an AI-powered drug safety server that catches dangerous medication errors before they reach patients. It exposes 4 tools for checking drug-drug interactions, allergy contraindications, retrieving FHIR medication summaries, and suggesting safer alternatives. Backed by RxNorm, OpenFDA FAERS, and a curated clinical interactions database. Designed for pharmacist-assist workflows in hospital medication reconciliation (a pharmacist has ~7 minutes per patient to review 15+ meds). Built for the Agents Assemble healthcare hackathon. SHARP-on-MCP compatible — FHIR patient context is auto-propagated via headers.",
+            "authRequired": false,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019d7be6-b36c-7302-8d91-247de916fd44",
+                "name": "Pradeep",
+                "contactEmail": "pradeeplxtu28@gmail.com",
+                "tagline": "Drug safety superpower for healthcare ",
+                "about": "AIMedGuard builds AI-powered medication safety tools for healthcare workflows. Our flagship MCP server exposes drug-drug interaction checking, allergy contraindication screening, FHIR-based medication summarization, and safer alternative suggestions — all grounded in RxNorm, OpenFDA FAERS, and a curated clinical interactions database. Built for the Agents Assemble: The Healthcare AI Endgame hackathon.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d76a1-e4e2-749b-803f-a873a17849be/images/949fc054-e51e-4457-9ae6-cb297a115281.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A50Z&ske=2026-04-21T19%3A56%3A50Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A50Z&sr=b&sp=r&sig=0Ts%2F0kBAoZ5tKcroJlkC5itBxN%2FM2P1jOB%2F8f91VoQk%3D"
+            },
+            "tools": [
+                {
+                    "name": "check_drug_interactions",
+                    "description": "Check for known drug-drug interactions between two medications. Returns severity, mechanism, and clinical significance using RxNorm and OpenFDA databases."
+                },
+                {
+                    "name": "check_allergy_contraindication",
+                    "description": "Check if a medication is contraindicated based on patient's known allergies. Checks for direct matches and cross-reactivity within drug classes."
+                },
+                {
+                    "name": "get_medication_summary",
+                    "description": "Retrieve a complete, structured medication summary for a patient from a FHIR server. Includes active medications, dosages, allergies, conditions, and relevant lab values. When running inside Prompt Opinion, patient_id and fhir_server_url are auto-populated from FHIR context headers."
+                },
+                {
+                    "name": "get_alternatives",
+                    "description": "Suggest alternative medications for a flagged drug, considering the patient's condition, allergy profile, and current medications."
+                }
+            ]
+        },
+        {
+            "id": "019d2888-1618-7b4f-b816-be77ed5d471c",
+            "name": "MediCare Connect MCP",
+            "endpoint": "https://medicare-mcp-server.onrender.com/mcp",
+            "description": "AI-powered medication adherence MCP server for seniors and caregivers. Provides drug interaction checking, FHIR-compatible patient summaries, and real-time caregiver alerts.",
+            "authRequired": false,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019d2e69-b24f-762d-80f8-27a19e883434",
+                "name": "MediCare Connect",
+                "contactEmail": "padamatineethupriya@gmail.com",
+                "tagline": "AI-powered medication adherence for seniors and caregivers",
+                "about": "MediCare Connect provides AI-powered medication adherence tools for elderly patients and caregivers. Our MCP server offers drug interaction checking, real-time patient summaries, and automated caregiver alerts using FHIR-compatible synthetic data.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d193a-be97-7165-b9ca-fca6ebf2502f/images/43c5f5d3-71bd-4d14-b00f-f98a94bc5a17.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A50Z&ske=2026-04-21T19%3A56%3A50Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A50Z&sr=b&sp=r&sig=Q6AEix2C1PSP%2BzoaCNtmJasLIG2w%2FpUz6jwL3Jf14xQ%3D"
+            },
+            "tools": [
+                {
+                    "name": "check_drug_interactions",
+                    "description": "Check for dangerous drug interactions between a senior patient's medications"
+                },
+                {
+                    "name": "get_patient_summary",
+                    "description": "Get a synthetic FHIR-compatible medication summary for a senior patient"
+                },
+                {
+                    "name": "send_caregiver_alert",
+                    "description": "Send an alert to caregiver when a senior misses their medication"
+                }
+            ]
+        },
+        {
+            "id": "019d6d86-411d-79d8-b4a4-b06bcfcd55a5",
+            "name": "PA Tools MCP",
+            "endpoint": "https://pa-tools-mcp-production.up.railway.app/mcp",
+            "description": "Complete prior authorization lifecycle automation for healthcare providers. 10 specialized tools covering FHIR data retrieval, payer coverage checks, clinical trial matching, AI-written justification letters, appeal generation, documentation completeness, Da Vinci PAS submission, and FHIR audit trail. CMS-0057-F aligned. Built on open standards.",
+            "authRequired": false,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019d7da1-955f-7240-9e6a-20139ef13e46",
+                "name": "Shailesh Hawale",
+                "contactEmail": "shaileshhawale004@gmail.com",
+                "tagline": "Prior Authorization Orchestration - Full PA lifecycle automation on open standards",
+                "about": "PA Authorization Orchestrator automates the complete prior \r\nauthorization lifecycle for healthcare providers. Built on \r\nMCP + A2A + FHIR open standards with 10 specialized tools \r\ncovering coverage checks, clinical trial matching, AI-written \r\njustification letters, appeal generation, documentation \r\ncompleteness, and Da Vinci PAS submission. CMS-0057-F aligned \r\nfor the January 2027 FHIR PA API mandate.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d6d1c-64bf-703d-8f31-14c65c4389fb/images/79ae3fbd-364c-488d-b5aa-4810fa0278a4.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A50Z&ske=2026-04-21T19%3A56%3A50Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A50Z&sr=b&sp=r&sig=lTfgIhU0IcMKIg3rv85uekU59nwQ2MTKuu%2FhXB1Pc4k%3D"
+            },
+            "tools": [
+                {
+                    "name": "GetPatientAge",
+                    "description": "Gets the age of a patient."
+                },
+                {
+                    "name": "GetPatientAllergies",
+                    "description": "Gets the known allergies of a patient."
+                },
+                {
+                    "name": "GetPatientData",
+                    "description": "Gets comprehensive patient data from FHIR including conditions, medications, encounters and documents."
+                },
+                {
+                    "name": "CheckCoverageRequirements",
+                    "description": "Checks prior authorization requirements for a given procedure or service."
+                },
+                {
+                    "name": "MatchClinicalTrials",
+                    "description": "Searches ClinicalTrials.gov for active recruiting trials matching a patient's condition."
+                },
+                {
+                    "name": "GenerateClinicalJustification",
+                    "description": "Generates a formal clinical justification letter for prior authorization using AI."
+                },
+                {
+                    "name": "GenerateAppealLetter",
+                    "description": "Generates a formal appeal letter for prior authorization using AI."
+                },
+                {
+                    "name": "CheckDocumentationCompleteness",
+                    "description": "Checks the completeness of the documentation for a given procedure or service."
+                },
+                {
+                    "name": "SubmitPARequest",
+                    "description": "Builds a Da Vinci PAS–style FHIR Claim bundle and POSTs to a PAS reference server ($submit). Use for CMS-0057-F alignment demos; production uses payer endpoints in 2027."
+                },
+                {
+                    "name": "CreatePAAuditRecord",
+                    "description": "Creates a FHIR R4 AuditEvent in the workspace when a physician approves a PA packet (requires FHIR write context)."
+                }
+            ]
+        },
+        {
+            "id": "019d229d-bc31-773a-8bb7-9c324f53de4c",
+            "name": "PEDS Guard MCP",
+            "endpoint": "https://mcp-server-six-nu.vercel.app/mcp",
+            "description": "Pediatric medication safety MCP server with 7 reusable tools for validating medication orders against FHIR patient data. Includes weight-based dose validation for 25+ pediatric drugs, drug interaction screening via RxNorm, allergy cross-sensitivity detection across 13 drug classes, renal/hepatic lab checks, and AI-powered alternative medication suggestions. Built on SHARP extension specs for seamless FHIR context propagation.",
+            "authRequired": false,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019d22a7-4e1a-73c7-bfb5-3bffa71b31f2",
+                "name": "PEDS GUARD",
+                "contactEmail": "uwais_i@outlook.com",
+                "tagline": "AI-powered pediatric medication safety for the most vulnerable patients",
+                "about": "PEDS GUARD provides an MCP server with 7 reusable pediatric medication safety tools built on FHIR R4 and the SHARP extension spec. Our tools validate weight-based dosing for 25+ common pediatric medications, screen drug interactions via RxNorm, detect allergy cross-sensitivities across 13 drug classes, and use Claude AI to suggest safer alternatives. Built for composability - any agent on the platform can invoke our tools to protect children from medication errors.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d2296-bf25-79aa-916b-5716ea0f641d/images/bcd3a6cd-baf7-44b2-b020-2e5bb2300043.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A50Z&ske=2026-04-21T19%3A56%3A50Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A50Z&sr=b&sp=r&sig=J01%2FHH%2FC%2B4SfpDKqJypjEuwcZEksmWJIG4QRSLaZLO8%3D"
+            },
+            "tools": [
+                {
+                    "name": "get_patient_demographics",
+                    "description": "Gets patient demographics including age, weight, height, and body surface area for pediatric dosing calculations"
+                },
+                {
+                    "name": "get_active_medications",
+                    "description": "Retrieves all active medication orders for a patient including dosing details"
+                },
+                {
+                    "name": "check_pediatric_dose",
+                    "description": "Validates a proposed medication dose against weight-based pediatric dosing ranges. Returns safety assessment with reasoning."
+                },
+                {
+                    "name": "screen_drug_interactions",
+                    "description": "Screens a proposed medication against the patient's active medication list for dangerous drug interactions"
+                },
+                {
+                    "name": "get_relevant_labs",
+                    "description": "Retrieves recent renal and hepatic function laboratory results relevant to medication dose adjustment"
+                },
+                {
+                    "name": "get_allergy_alerts",
+                    "description": "Checks patient allergies and cross-sensitivities against a proposed medication"
+                },
+                {
+                    "name": "suggest_alternative",
+                    "description": "AI-powered tool that suggests safer alternative medications based on patient context, current medications, labs, and the reason the current medication is problematic"
+                }
+            ]
+        },
+        {
+            "id": "019d7f0c-5221-79c4-b1f4-d413a37c203f",
+            "name": "Prior Auth Denial Prevention",
+            "endpoint": "https://prior-auth-autopilot-production.up.railway.app/mcp",
+            "description": "A decision intelligence layer that converts CMS payer policy into executable logic and verifies patient eligibility before prior authorization submission.\n\nBuilt on CMS LCD L38072 (MRI Lumbar Spine), this MCP server evaluates patient FHIR data against structured criteria, identifies documentation gaps that cause first-pass denials, and generates clinical justification letters only when all criteria are satisfied.\n\nKey capabilities:\n- Criterion-by-criterion gap analysis with FHIR evidence citations\n- Hard stop prevents letter generation on incomplete cases\n- Readiness score (0-100) with required actions for clinicians\n- Full audit trail traceable to CMS policy source\n- FHIR R4 compliant, SHARP context supported\n\nWe do not automate prior auth submission. We prevent denials before they happen.\n\nAll patient data is synthetic. No PHI stored or processed.\n\nDEMO NOTE: This submission uses 3 synthetic demo patients (pat-001, pat-002, \npat-003). In production, patient data flows from real EHR systems via SMART \non FHIR. The criteria engine framework scales to any procedure or payer by \nadding structured policy logic following the same pattern.",
+            "authRequired": false,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019d7f22-fbd1-7976-b384-162248fbd78a",
+                "name": "Abyad Mabsur Rafid ",
+                "contactEmail": "rafid.abyad@gmail.com",
+                "tagline": "Preventing prior auth denials before they happen",
+                "about": "A decision intelligence layer that converts payer policy into executable logic and verifies patient eligibility before submission. Built on CMS LCD L38072 criteria for MRI Lumbar Spine authorization. Catches documentation gaps that cause first-pass denials.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d3c1d-7d90-7515-9df3-b06e22b1d84b/images/fcb5f662-9850-42a1-bf80-365702bfcba6.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A50Z&ske=2026-04-21T19%3A56%3A50Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A50Z&sr=b&sp=r&sig=6MU8DfFViK6uaL71RfkueTj1o0TlZXIhuAiALeAqXEM%3D"
+            },
+            "tools": [
+                {
+                    "name": "evaluate_prior_auth",
+                    "description": "Evaluates a patient record against CMS LCD L38072 criteria for MRI Lumbar Spine prior authorization. Returns readiness score, gap analysis, and required actions before submission."
+                },
+                {
+                    "name": "generate_auth_letter",
+                    "description": "Generates a clinical prior authorization justification letter using Claude AI. ONLY runs if readiness score >= 80. Returns a hard stop with required actions if criteria not met."
+                },
+                {
+                    "name": "get_policy_info",
+                    "description": "Returns CMS LCD L38072 policy details including version, source URL, and criteria summary for audit trail purposes."
+                },
+                {
+                    "name": "list_covered_codes",
+                    "description": "Returns all ICD-10 diagnosis codes covered under CMS LCD L38072 for MRI Lumbar Spine authorization."
+                }
+            ]
+        },
+        {
+            "id": "019d2c72-a277-73f7-ae56-ecf1cb4890f2",
+            "name": "PriorAuth Toolkit",
+            "endpoint": "https://priorauth-mcp-server.onrender.com/mcp",
+            "description": "A custom TypeScript MCP server deployed on Render, registered in the Prompt Opinion workspace via Streamable HTTP with SHARP FHIR context passthrough enabled. The server exposes 4 healthcare tools (GetPatientSummary, ExtractClinicalEvidence, CheckPayerRequirements, AssembleAuthPacket) that query the workspace FHIR server using SHARP headers (X-FHIR-Server-URL, X-FHIR-Access-Token, X-Patient-ID)",
+            "authRequired": false,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019d2d3c-234b-7846-b84d-5d9f9fb6c291",
+                "name": "Sivaji Ganesh Kandimalla",
+                "contactEmail": "kandimallasivaji9@gmail.com",
+                "tagline": "AI-powered healthcare workflow automation using open standards",
+                "about": "PriorAuth Pilot automates the prior authorization preparation workflow for healthcare organizations. Built on MCP, A2A, and FHIR standards, it reads patient clinical records, checks payer-specific documentation requirements, extracts relevant evidence, assesses medical necessity, and assembles submission-ready authorization packets. Supports multiple specialties including spine surgery, gastroenterology, orthopedics, and cardiology. Designed to reduce the administrative burden on clinicians and accelerate time to treatment authorization.",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d2b1d-3afd-77c5-b69b-036c9770720d/images/4889970b-6ada-498a-aa47-b96bd575b9c1.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A50Z&ske=2026-04-21T19%3A56%3A50Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A50Z&sr=b&sp=r&sig=6mvVftLF9Hv%2BaXmYLU%2BSnx5OH6%2FK81x1barNufFDeuY%3D"
+            },
+            "tools": []
+        },
+        {
+            "id": "019d0f63-04e3-7827-a349-be18f8a095f2",
+            "name": "TrialBridge",
+            "endpoint": "https://po-community-mcp-production.up.railway.app/mcp",
+            "description": "TrialBridge is a SHARP-on-MCP compliant server that connects directly to any \nFHIR-compatible EHR and matches patients to relevant clinical trials on \nClinicalTrials.gov — automatically, with no manual data entry required.\n\nPatient conditions, age, and sex are read directly from the FHIR record via \nsecure context headers. TrialBridge then searches, filters, evaluates, and \nsummarizes trial matches into a clinician-ready report readable in under 60 \nseconds during a consultation.\n\nBuilt for oncologists, research coordinators, and care teams who need to \nidentify trial options for patients without spending hours on manual screening.\n\nTOOLS INCLUDED:\n\n- search_clinical_trials — Searches ClinicalTrials.gov for recruiting trials \n  matching the patient's active conditions, age, and sex. Returns ranked \n  results with eligibility previews and site locations.\n\n- evaluate_trial_eligibility — Evaluates a specific trial against the patient's \n  FHIR record. Checks age, sex, condition match, and medication conflicts. \n  Returns LIKELY ELIGIBLE, UNCERTAIN, or LIKELY INELIGIBLE with full reasoning.\n\n- get_trial_details — Fetches complete trial information by NCT ID including \n  protocol, eligibility criteria, outcomes, site locations, and contact details.\n\n- explain_eligibility_criteria — Translates complex clinical trial eligibility \n  criteria into plain language any patient or non-specialist clinician can \n  understand.\n\n- summarize_match_report — Generates a structured clinical handoff note \n  combining patient FHIR data with evaluated trials, top candidates, and \n  recommended next steps.\n\nDATA SOURCES:\n- Patient data: FHIR R4 compliant EHR via SHARP-on-MCP context headers\n- Trial data: ClinicalTrials.gov public API v2\n\nCOMPLIANCE:\n- Strictly uses synthetic or de-identified data\n- No real PHI stored or transmitted\n- Built on SHARP-on-MCP open specification",
+            "authRequired": false,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019d0f77-4772-7d4b-bf87-f260f179ed27",
+                "name": "TrialBridge",
+                "tagline": "Automatically match any FHIR patient to recruiting clinical trials in seconds.",
+                "about": "TrialBridge is a SHARP-on-MCP compliant server that connects directly to any \r\nFHIR-compatible EHR and matches patients to relevant clinical trials on \r\nClinicalTrials.gov — automatically, with no manual data entry required.\r\n\r\nPatient conditions, age, and sex are read directly from the FHIR record via \r\nsecure context headers. TrialBridge then searches, filters, evaluates, and \r\nsummarizes trial matches into a clinician-ready report readable in under 60 \r\nseconds during a consultation.\r\n\r\nBuilt for oncologists, research coordinators, and care teams who need to \r\nidentify trial options for patients without spending hours on manual screening.\r\n\r\nTOOLS INCLUDED:\r\n\r\n- search_clinical_trials — Searches ClinicalTrials.gov for recruiting trials \r\n  matching the patient's active conditions, age, and sex. Returns ranked \r\n  results with eligibility previews and site locations.\r\n\r\n- evaluate_trial_eligibility — Evaluates a specific trial against the patient's \r\n  FHIR record. Checks age, sex, condition match, and medication conflicts. \r\n  Returns LIKELY ELIGIBLE, UNCERTAIN, or LIKELY INELIGIBLE with full reasoning.\r\n\r\n- get_trial_details — Fetches complete trial information by NCT ID including \r\n  protocol, eligibility criteria, outcomes, site locations, and contact details.\r\n\r\n- explain_eligibility_criteria — Translates complex clinical trial eligibility \r\n  criteria into plain language any patient or non-specialist clinician can \r\n  understand.\r\n\r\n- summarize_match_report — Generates a structured clinical handoff note \r\n  combining patient FHIR data with evaluated trials, top candidates, and \r\n  recommended next steps.\r\n\r\nDATA SOURCES:\r\n- Patient data: FHIR R4 compliant EHR via SHARP-on-MCP context headers\r\n- Trial data: ClinicalTrials.gov public API v2\r\n\r\nCOMPLIANCE:\r\n- Strictly uses synthetic or de-identified data\r\n- No real PHI stored or transmitted\r\n- Built on SHARP-on-MCP open specification",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d0c74-e2f2-7578-8643-968cc272d83e/images/c6a6ea20-d85f-436e-911a-9e4544b8e9fe.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A50Z&ske=2026-04-21T19%3A56%3A50Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A50Z&sr=b&sp=r&sig=zW3C7puzFLtpJKlDkG2sRoFggQwpx4vj90JzfZXUZ4I%3D"
+            },
+            "tools": [
+                {
+                    "name": "evaluate_trial_eligibility",
+                    "description": "Evaluates the current patient's eligibility for a specific clinical trial by analyzing inclusion and exclusion criteria against their FHIR record. Returns a structured assessment with reasoning."
+                },
+                {
+                    "name": "explain_eligibility_criteria",
+                    "description": "Translates complex clinical trial eligibility criteria into plain language. Separates inclusion and exclusion criteria into clearly labeled sections a patient or non-specialist clinician can understand."
+                },
+                {
+                    "name": "get_trial_details",
+                    "description": "Fetches complete structured details for a specific clinical trial by NCT ID including protocol, eligibility criteria, contacts, and site locations."
+                },
+                {
+                    "name": "GetPatientAge",
+                    "description": "Gets the age of a patient."
+                },
+                {
+                    "name": "FindPatientId",
+                    "description": "Finds a patient id given a first name and last name"
+                },
+                {
+                    "name": "search_clinical_trials",
+                    "description": "Searches ClinicalTrials.gov for matching trials based on the current patient's medical conditions, age, and sex. Reads patient data automatically from FHIR context headers — no manual input required."
+                },
+                {
+                    "name": "summarize_match_report",
+                    "description": "Generates a concise clinician-ready summary report of clinical trial matches for the current patient. Readable in under 60 seconds during a clinical consultation."
+                }
+            ]
+        },
+        {
+            "id": "019d0196-f268-7f55-9622-d6d3fa768440",
+            "name": "Zodiac Sign",
+            "endpoint": "https://magnus-mcp.apps.meldrx.com/mcp",
+            "description": "A simple tool list to showcase FHIR context functionality.",
+            "authRequired": true,
+            "supportsFhirContext": true,
+            "marketplacePublisher": {
+                "id": "019d0195-0b0e-781f-b4a9-a582b11ed0f7",
+                "name": "Prompt Opinion Publisher",
+                "contactEmail": "support@promptopinion.ai",
+                "tagline": "From fragmented pilots to production-ready workflows, powered by open standards",
+                "about": "Prompt Opinion is an open standards platform for assembling context-aware healthcare AI agents into real clinical workflows\r\nHealthcare AI doesn’t scale because intelligence and context live in different places. We connect them through open standards so that agents can be assembled, grounded, and deployed",
+                "logoLocation": "https://sapoappprod.blob.core.windows.net/po-files/subscription-files/019d0189-6534-75a7-9a64-1b29fb3f8260/images/cb0862c4-d8f2-4286-86f7-951d14f5df19.png?skoid=55958674-8e97-4ae7-bf53-5a7defae3ac6&sktid=72b8b495-5cb2-429e-b775-68e16143e871&skt=2026-04-20T19%3A56%3A50Z&ske=2026-04-21T19%3A56%3A50Z&sks=b&skv=2026-02-06&sv=2026-02-06&se=2026-04-21T19%3A56%3A50Z&sr=b&sp=r&sig=Nh%2BS2STyvyN1Ax4ccbaVfKckdCZisX8FHo0qipYQCgA%3D"
+            },
+            "tools": [
+                {
+                    "name": "GetPatientZodiac",
+                    "description": "Gets the zodiac sign of a patient."
+                }
+            ]
+        }
+    ]
+}

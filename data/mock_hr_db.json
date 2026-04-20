@@ -1,0 +1,60 @@
+{
+  "clinicians": [
+    {
+      "id": "DR-101",
+      "name": "Dr. Sarah Chen",
+      "specialty": "Cardiology",
+      "status": "Available",
+      "current_patient_load": 1,
+      "location": "North Wing ER"
+    },
+    {
+      "id": "DR-102",
+      "name": "Dr. Marcus Johnson",
+      "specialty": "Neurology",
+      "status": "In Surgery",
+      "current_patient_load": 4,
+      "location": "OR 3"
+    },
+    {
+      "id": "DR-103",
+      "name": "Dr. Elena Rodriguez",
+      "specialty": "Trauma Surgery",
+      "status": "Available",
+      "current_patient_load": 2,
+      "location": "Trauma Bay A"
+    },
+    {
+      "id": "RN-201",
+      "name": "Nurse James Wilson",
+      "specialty": "ICU",
+      "status": "Available",
+      "current_patient_load": 1,
+      "location": "ICU Post 2"
+    },
+    {
+      "id": "DR-104",
+      "name": "Dr. Emily Wong",
+      "specialty": "Pulmonology",
+      "status": "Available",
+      "current_patient_load": 2,
+      "location": "Ward 4B"
+    },
+    {
+      "id": "DR-105",
+      "name": "Dr. Richard Thompson",
+      "specialty": "Orthopedics",
+      "status": "Available",
+      "current_patient_load": 0,
+      "location": "Clinic Room 2"
+    },
+    {
+      "id": "DR-106",
+      "name": "Dr. Alisha Gupta",
+      "specialty": "Neurology",
+      "status": "Available",
+      "current_patient_load": 1,
+      "location": "Neuro Ward A"
+    }
+  ]
+}

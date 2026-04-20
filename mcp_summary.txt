@@ -1,0 +1,266 @@
+--- 1. AI-Powered FHIR Auto-Fixer ---
+Description: AI-Powered FHIR Auto-Fixer validates and automatically fixes broken FHIR R4 resources using HAPI FHIR validation + Claude AI. Returns report card grades (A-F), per-fix confidence scores (0-100), plain-English clinical explanations, and field-by-field diffs. Supports US Core profiles for 19 resource ...
+Tools (4):
+  - validate_and_fix
+  - list_profiles
+  - explain_error
+  - batch_validate_and_fix
+
+--- 2. ALICE ---
+Description: Automates prior authorization for specialty medications. Performs medication reconciliation, assembles FHIR clinical evidence, evaluates payer policy criteria, and composes a complete prior authorization packet ready for payer submission....
+Tools (7):
+  - alice_fhir_search
+  - alice_fhir_read
+  - alice_policy_check
+  - alice_run_medrec
+  - alice_run_evidence
+  - alice_run_compose
+  - alice_run_full_prior_auth
+
+--- 3. AuthArmor ---
+Description: AuthArmor is a SHARP-on-MCP server that helps clinicians fight denied prior authorizations. It reads patient FHIR records (MedicationRequest, ClaimResponse, Condition, Observation), searches payer policies, and generates citation-driven appeal letters backed by specific clinical data — no hallucinat...
+Tools (3):
+  - CheckAuthStatus
+  - GenerateAppeal
+  - GetAppealPdf
+
+--- 4. AuthPilot ---
+Description: AI-powered prior authorization agent built on MCP + FHIR R4. 
+Reads patient clinical context, evaluates payer criteria, 
+generates evidence-based justification using Gemini 2.5 Flash, 
+and submits Da Vinci PAS-compliant requests with full audit trail....
+Tools (4):
+  - get_patient_clinical_context
+  - check_prior_auth_required
+  - build_clinical_justification
+  - submit_prior_auth_request
+
+--- 5. CareGap MCP ---
+Description: AI-powered HEDIS/CMS quality measure gap identification and closure, delivered as a SHARP-on-MCP server for healthcare AI agents. 
+
+### What it does
+CareGap MCP evaluates patients against 5 HEDIS quality measures, discovers exclusions that rule engines miss by reading clinical notes with Claude, and...
+Tools (8):
+  - ping
+  - get_measure_specification
+  - identify_open_measure_gaps
+  - calculate_measure_eligibility
+  - assess_measure_exclusions
+  - draft_patient_outreach
+  - rank_gaps_by_priority
+  - panel_gap_summary
+
+--- 6. ChileWait ---
+Description: ChileWait is an MCP server that provides AI-powered cross-regional referral recommendations for oncology patients in Chile's public  health system. It crosses synthetic FHIR R4 patient profiles with  RNLE waitlist data across all 16 Chilean health service regions  to recommend optimal transfers. Bui...
+Tools (4):
+  - get_patient_profile
+  - query_waitlist
+  - recommend_referral
+  - generate_heatmap_data
+
+--- 7. ClinAssemble CDS ---
+Description: ClinAssemble CDS MCP Server provides 6 clinical decision support tools: patient summaries from FHIR R4, drug interaction detection with triple whammy analysis, lab trend tracking, cardiovascular and readmission risk scoring, evidence-based clinical guidelines, and prioritized clinical alerts. Connec...
+Tools (0):
+
+--- 8. Clinical Decision Support ---
+Description: Clinical Decision Support MCP Server provides 9 AI-powered healthcare tools for clinical decision making. Tools include: patient summary generation, drug-drug interaction analysis with severity classification, lab result interpretation with trend detection and abnormality flagging, clinical risk sco...
+Tools (9):
+  - suggest_care_plan
+  - calculate_risk_scores
+  - check_contraindications
+  - check_drug_interactions
+  - interpret_lab_results
+  - parse_clinical_notes
+  - GetPatientAge
+  - FindPatientId
+  - generate_patient_summary
+
+--- 9. ClinicalMem ---
+Description: Persistent clinical memory for healthcare AI agents. Detects drug interactions, allergy conflicts, lab contraindications, provider disagreements, and maintains audit trails. SHARP-on-MCP compliant....
+Tools (9):
+  - store_clinical_observation
+  - recall_patient_context
+  - check_medication_conflicts
+  - check_allergy_conflicts
+  - get_treatment_dependencies
+  - get_clinical_audit_trail
+  - summarize_patient_history
+  - detect_belief_drift
+  - ingest_patient_data
+
+--- 10. Clinical Oracle ---
+Description: Clinical Oracle is an MCP server exposing polypharmacy risk intelligence tools powered by real FDA FAERS adverse event data. Three composable tools — signal_scan, risk_score, and alert_draft — work in sequence to surface dangerous drug combinations, generate patient-specific risk tiers using RAG, an...
+Tools (4):
+  - signal_scan
+  - risk_score
+  - alert_draft
+  - health_check
+
+--- 11. CliniqBridge ---
+Description: Specialising in interoperable healthcare AI solutions. Our tools focus on MCP-standard servers and A2A agents that streamline clinical workflows through secure SHARP context propagation....
+Tools (4):
+  - get_patient_summary
+  - get_conditions
+  - get_medications
+  - get_encounters
+
+--- 12. DaktariTB ---
+Description: DaktariTB is a clinical action layer for tuberculosis and TB/HIV co-infection management in Kenyan healthcare settings. Where most healthcare AI reasons, DaktariTB acts — turning clinical decisions into concrete, standards-compliant FHIR writes.
+
+Three tools for PLHIV and TB care:
+
+order_tb_workup
+P...
+Tools (3):
+  - order_tb_workup
+  - adjust_art_for_rif
+  - generate_tb_notification
+
+--- 13. Diagnostic Blind Spot Auditor ---
+Description: A Clinical Red-Teaming Agent that uses FHIR-standardized data to catch life-threatening diagnostic errors before they reach the patient....
+Tools (3):
+  - audit_blind_spots
+  - check_med_safety
+  - analyze_trends
+
+--- 14. FHIR Healthcare Tools ---
+Description: FHIR R4 healthcare data tools for the Model Context Protocol. Search patients, retrieve conditions, medications, observations, and lab results from FHIR-compliant servers. Includes clinical calculators for BMI, eGFR (CKD-EPI 2021), and MELD-Na scoring. Connects to public HAPI FHIR R4 test server — n...
+Tools (7):
+  - search_patients
+  - get_patient
+  - get_patient_conditions
+  - get_patient_medications
+  - get_patient_observations
+  - search_medications
+  - clinical_calculator
+
+--- 15. FHIR MCP Server ---
+Description: Test connection with the FHIR extension based MCP server...
+Tools (2):
+  - GetPatientAge
+  - FindPatientId
+
+--- 16. Formulari Bridge MCP ---
+Description: Formulari Bridge pharmacy orchestration — 11 MCP tools for drug substitution safety. Rules engine fires contraindication flags across 9 clinical rules. HMAC-signed audit trail. 
+FHIR R4 patient context via SHARP extension. 
+Synthetic data only....
+Tools (11):
+  - getHardwareInventory_mcp
+  - getLogisticsEstimate_mcp
+  - getFormularyAlternatives_mcp
+  - getDoseVariants_mcp
+  - flagLowStockReplenishment_mcp
+  - getExternalPharmacyOptions_mcp
+  - getAuditTrace_mcp
+  - runFullPharmacyCheck_mcp
+  - classifyClinicalIntent_mcp
+  - getPharmacySummary_mcp
+  - confirmDispensing_mcp
+
+--- 17. HealthPulse AI ---
+Description: Query health data via the HealthPulse API...
+Tools (5):
+  - quality_monitor
+  - care_gap_finder
+  - equity_detector
+  - facility_benchmark
+  - executive_briefing
+
+--- 18. LOGOS _DUAL_ V1 ---
+Description: ⚡ LOGOS DUAL VXX1: The Geometric Guardian of Clinical Certainty
+Deterministic Stabilization for Healthcare AI Endgame
+🔬 The Vision: Solving "The Last Mile"
+In the current landscape of Generative AI, the primary barrier to clinical adoption is stochastic drift—the probabilistic nature of LLMs that le...
+Tools (2):
+  - LogosXXX1
+  - LogosXXX1
+
+--- 19. MCPHealthContextOctopus ---
+Description: Created Custom Agent "PatientHealthContextAgent"  with Customized System prompt and added below 3 tools to this mcp-health-context-server 
+ 1. GetPatientBloodPressure
+2. GetPatientCholesterol
+3. GetPatientTriaglycerides
+
+along with enabling FHIR context extension....
+Tools (6):
+  - GetPatientAge
+  - GetPatientAllergies
+  - FindPatientId
+  - GetPatientBloodPressure
+  - GetPatientCholesterol
+  - GetPatientTriaglycerides
+
+--- 20. MedGuard Drug Safety ---
+Description: MedGuard is an AI-powered drug safety server that catches dangerous medication errors before they reach patients. It exposes 4 tools for checking drug-drug interactions, allergy contraindications, retrieving FHIR medication summaries, and suggesting safer alternatives. Backed by RxNorm, OpenFDA FAER...
+Tools (4):
+  - check_drug_interactions
+  - check_allergy_contraindication
+  - get_medication_summary
+  - get_alternatives
+
+--- 21. MediCare Connect MCP ---
+Description: AI-powered medication adherence MCP server for seniors and caregivers. Provides drug interaction checking, FHIR-compatible patient summaries, and real-time caregiver alerts....
+Tools (3):
+  - check_drug_interactions
+  - get_patient_summary
+  - send_caregiver_alert
+
+--- 22. PA Tools MCP ---
+Description: Complete prior authorization lifecycle automation for healthcare providers. 10 specialized tools covering FHIR data retrieval, payer coverage checks, clinical trial matching, AI-written justification letters, appeal generation, documentation completeness, Da Vinci PAS submission, and FHIR audit trai...
+Tools (10):
+  - GetPatientAge
+  - GetPatientAllergies
+  - GetPatientData
+  - CheckCoverageRequirements
+  - MatchClinicalTrials
+  - GenerateClinicalJustification
+  - GenerateAppealLetter
+  - CheckDocumentationCompleteness
+  - SubmitPARequest
+  - CreatePAAuditRecord
+
+--- 23. PEDS Guard MCP ---
+Description: Pediatric medication safety MCP server with 7 reusable tools for validating medication orders against FHIR patient data. Includes weight-based dose validation for 25+ pediatric drugs, drug interaction screening via RxNorm, allergy cross-sensitivity detection across 13 drug classes, renal/hepatic lab...
+Tools (7):
+  - get_patient_demographics
+  - get_active_medications
+  - check_pediatric_dose
+  - screen_drug_interactions
+  - get_relevant_labs
+  - get_allergy_alerts
+  - suggest_alternative
+
+--- 24. Prior Auth Denial Prevention ---
+Description: A decision intelligence layer that converts CMS payer policy into executable logic and verifies patient eligibility before prior authorization submission.
+
+Built on CMS LCD L38072 (MRI Lumbar Spine), this MCP server evaluates patient FHIR data against structured criteria, identifies documentation ga...
+Tools (4):
+  - evaluate_prior_auth
+  - generate_auth_letter
+  - get_policy_info
+  - list_covered_codes
+
+--- 25. PriorAuth Toolkit ---
+Description: A custom TypeScript MCP server deployed on Render, registered in the Prompt Opinion workspace via Streamable HTTP with SHARP FHIR context passthrough enabled. The server exposes 4 healthcare tools (GetPatientSummary, ExtractClinicalEvidence, CheckPayerRequirements, AssembleAuthPacket) that query the...
+Tools (0):
+
+--- 26. TrialBridge ---
+Description: TrialBridge is a SHARP-on-MCP compliant server that connects directly to any 
+FHIR-compatible EHR and matches patients to relevant clinical trials on 
+ClinicalTrials.gov — automatically, with no manual data entry required.
+
+Patient conditions, age, and sex are read directly from the FHIR record via ...
+Tools (7):
+  - evaluate_trial_eligibility
+  - explain_eligibility_criteria
+  - get_trial_details
+  - GetPatientAge
+  - FindPatientId
+  - search_clinical_trials
+  - summarize_match_report
+
+--- 27. Zodiac Sign ---
+Description: A simple tool list to showcase FHIR context functionality....
+Tools (1):
+  - GetPatientZodiac
+
